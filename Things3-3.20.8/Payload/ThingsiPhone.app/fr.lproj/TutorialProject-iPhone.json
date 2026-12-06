@@ -1,0 +1,356 @@
+[
+  {
+    "attributes" : {
+      "items" : [
+        {
+          "attributes" : {
+            "title" : "Découvrir les principes de base"
+          },
+          "operation" : "create",
+          "type" : "heading"
+        },
+        {
+          "attributes" : {
+            "notes" : "Ceci est une tâche ! Pour la terminer, touchez la case qui se trouve à gauche. Les tâches terminées sont regroupées au bas du projet.",
+            "title" : "Toucher cette tâche"
+          },
+          "operation" : "create",
+          "type" : "to-do"
+        },
+        {
+          "attributes" : {
+            "notes" : "À vous de jouer : réduisez cette tâche, puis touchez le bouton bleu +.",
+            "title" : "Créer une tâche"
+          },
+          "operation" : "create",
+          "type" : "to-do"
+        },
+        {
+          "attributes" : {
+            "notes" : "Touchez ci-dessous le bouton représentant un calendrier pour planifier cette tâche. Choisissez Aujourd'hui.",
+            "title" : "Placer cette tâche dans Aujourd'hui"
+          },
+          "operation" : "create",
+          "type" : "to-do"
+        },
+        {
+          "attributes" : {
+            "notes" : "Appuyez de nouveau sur le bouton du calendrier, mais choisissez cette fois-ci une date située dans le futur. La tâche apparaîtra automatiquement dans votre liste Aujourd'hui à la date en question.\n\nAu sein des projets, les tâches programmées à une date ultérieure s'affichent en bas.\n\nAstuce : Tirez le contenu de la fenêtre surgissante noire vers le bas pour afficher le clavier. Vous pourrez alors saisir la date et l'heure.",
+            "title" : "Remettre cette tâche à plus tard"
+          },
+          "operation" : "create",
+          "type" : "to-do"
+        },
+        {
+          "attributes" : {
+            "notes" : "Pour réorganiser votre liste, appuyez de façon prolongée sur une tâche, puis faites-la glisser à l'emplacement souhaité.",
+            "title" : "Réorganiser vos tâches"
+          },
+          "operation" : "create",
+          "type" : "to-do"
+        },
+        {
+          "attributes" : {
+            "notes" : "Passons maintenant à la vitesse supérieure ! Quittez ce projet, revenez à vos listes, puis touchez le bouton bleu « + » pour ajouter votre propre projet.",
+            "title" : "Créer un projet"
+          },
+          "operation" : "create",
+          "type" : "to-do"
+        },
+        {
+          "attributes" : {
+            "notes" : "Créez un domaine pour chaque sphère de votre vie : Travail, Famille, Argent, etc. Vous pourrez ensuite glisser-déposer des projets dans ces domaines pour vous organiser.\n\nQuittez ce projet, revenez à vos listes, puis touchez le bouton bleu « + » pour ajouter votre premier domaine.\n\nContrairement aux projets, les domaines ne sont jamais terminés.",
+            "title" : "S’organiser grâce aux domaines"
+          },
+          "operation" : "create",
+          "type" : "to-do"
+        },
+        {
+          "attributes" : {
+            "notes" : "Vous savez tout, alors commencez à ajouter des projets et des tâches en fonction de vos besoins.\n\nVous pouvez à tout moment rouvrir ce projet pour découvrir les fonctionnalités avancées ci-dessous. Une fois le projet consulté en entier, touchez l’anneau de progression qui se trouve en haut pour le marquer comme terminé.\n\nNous espérons que Things vous plaira !",
+            "title" : "Et voilà !"
+          },
+          "operation" : "create",
+          "type" : "to-do"
+        },
+        {
+          "attributes" : {
+            "title" : "Ajuster votre configuration"
+          },
+          "operation" : "create",
+          "type" : "heading"
+        },
+        {
+          "attributes" : {
+            "notes" : "Vous pouvez connecter vos calendriers à Things et visualiser simultanément l'ensemble de vos événements et de vos tâches. Pour activer cette fonctionnalité, accédez aux réglages Things → Événements de calendrier.",
+            "title" : "Afficher vos événements de calendrier"
+          },
+          "operation" : "create",
+          "type" : "to-do"
+        },
+        {
+          "attributes" : {
+            "checklist-items" : [
+              {
+                "attributes" : {
+                  "title" : "Ouvrez Safari"
+                },
+                "operation" : "create",
+                "type" : "checklist-item"
+              },
+              {
+                "attributes" : {
+                  "title" : "Touchez le bouton de partage"
+                },
+                "operation" : "create",
+                "type" : "checklist-item"
+              },
+              {
+                "attributes" : {
+                  "title" : "Dans la ligne d'icônes, repérez Things"
+                },
+                "operation" : "create",
+                "type" : "checklist-item"
+              },
+              {
+                "attributes" : {
+                  "title" : "Si vous ne voyez pas Things, touchez « Plus » pour le trouver"
+                },
+                "operation" : "create",
+                "type" : "checklist-item"
+              }
+            ],
+            "notes" : "L'extension de partage de Things vous permet de créer rapidement des tâches à partir d'autres apps.\n\nPour l'activer :",
+            "title" : "Activer l'extension de partage"
+          },
+          "operation" : "create",
+          "type" : "to-do"
+        },
+        {
+          "attributes" : {
+            "notes" : "Les widgets vous permettent de consulter rapidement vos listes et de créer des tâches à partir de l'écran d'accueil ou de l'écran verrouillé.\n\nSur l'écran d'accueil :\n1. Appuyez de manière prolongée sur l'icône d'une application, puis choisissez « Modifier l'écran d'accueil ».\n2. En haut de l'écran, appuyez sur le bouton « + ».\n3. Recherchez Things et ajoutez le widget.\n4. Appuyez sur le widget pour le retourner, puis choisissez la liste à afficher.\n\nSur l'écran verrouillé :\n1. Verrouillez votre iPhone.\n2. Appuyez de manière prolongée sur le fond d'écran.\n3. Appuyez sur « Personnaliser ».\n4. Appuyez sur l'écran verrouillé.\n5. Appuyez sur l'un des rectangles situés au-dessus de l'horloge ou en dessous.\n6. Repérez Things et ajoutez le widget.\n7. Si le widget affiche une liste, appuyez dessus pour choisir la liste à afficher.",
+            "title" : "Ajouter des widgets"
+          },
+          "operation" : "create",
+          "type" : "to-do"
+        },
+        {
+          "attributes" : {
+            "notes" : "Things Cloud assure la synchronisation de vos tâches sur Mac, iPad, iPhone, Watch et Vision Pro. Pour créer un compte gratuit, accédez aux réglages Things → Things Cloud.\n\nMême si vous n'utilisez qu'un seul appareil, vous pouvez créer un compte Things Cloud : vos données seront ainsi sauvegardées en lieu sûr.",
+            "title" : "Synchroniser vos appareils"
+          },
+          "operation" : "create",
+          "type" : "to-do"
+        },
+        {
+          "attributes" : {
+            "title" : "Améliorer votre productivité"
+          },
+          "operation" : "create",
+          "type" : "heading"
+        },
+        {
+          "attributes" : {
+            "checklist-items" : [
+              {
+                "attributes" : {
+                  "title" : "Faites glisser l'élément vers le haut pour créer une tâche où vous le souhaitez"
+                },
+                "operation" : "create",
+                "type" : "checklist-item"
+              },
+              {
+                "attributes" : {
+                  "title" : "Faites glisser la tâche vers le bord gauche du projet pour créer un en-tête (une ligne en pointillés apparaîtra)"
+                },
+                "operation" : "create",
+                "type" : "checklist-item"
+              }
+            ],
+            "notes" : "Ce bouton bleu au bas de l'écran est plus puissant qu'il n'en a l'air : il peut être déplacé.",
+            "title" : "Faire glisser le bouton Plus"
+          },
+          "operation" : "create",
+          "type" : "to-do"
+        },
+        {
+          "attributes" : {
+            "notes" : "Quelle que soit la liste active, vous pouvez ajouter rapidement des tâches dans À classer. Commencez par faire glisser le bouton Plus, puis déposez-le sur le raccourci À classer qui apparaît à gauche.",
+            "title" : "Ajouter rapidement des éléments dans À classer"
+          },
+          "operation" : "create",
+          "type" : "to-do"
+        },
+        {
+          "attributes" : {
+            "notes" : "Vous souhaitez reporter rapidement une tâche ?\n→ Balayez-la vers la droite\n\nVous souhaitez modifier plusieurs tâches simultanément ?\n← Balayez-les vers la gauche\n\nPour essayer, réduisez cette tâche.",
+            "title" : "Balayer l’écran pour accéder aux actions rapides"
+          },
+          "operation" : "create",
+          "type" : "to-do"
+        },
+        {
+          "attributes" : {
+            "notes" : "Grâce à la fonctionnalité de recherche rapide, vous trouvez facilement ce que vous cherchez.\n\nRéduisez cette tâche, accédez au haut du projet, puis tirez la barre vers le bas pour afficher le champ de recherche.\n\nSaisissez ensuite du texte (le nom d'une liste, d'un projet ou d'une tâche, ou un mot-clé, par exemple) pour accéder instantanément au contenu souhaité.",
+            "title" : "Effectuer des recherches et naviguer"
+          },
+          "operation" : "create",
+          "type" : "to-do"
+        },
+        {
+          "attributes" : {
+            "checklist-items" : [
+              {
+                "attributes" : {
+                  "title" : "Préchauffer le four à 175 °C"
+                },
+                "operation" : "create",
+                "type" : "checklist-item"
+              },
+              {
+                "attributes" : {
+                  "title" : "Mélanger 1 cup de beurre de cacahuètes, 1 cup de sucre blanc et 1 œuf au batteur électrique jusqu'à ce que le mélange soit homogène et crémeux"
+                },
+                "operation" : "create",
+                "type" : "checklist-item"
+              },
+              {
+                "attributes" : {
+                  "title" : "Former de petites boules sur une plaque à pâtisserie et les aplatir avec une fourchette pour dessiner des croisillons"
+                },
+                "operation" : "create",
+                "type" : "checklist-item"
+              },
+              {
+                "attributes" : {
+                  "title" : "Cuire au four pendant 10 minutes, puis laisser refroidir 2 minutes"
+                },
+                "operation" : "create",
+                "type" : "checklist-item"
+              }
+            ],
+            "notes" : "Décomposez une tâche en plusieurs étapes en ajoutant une liste de pointage. Vous pouvez vous en servir pour suivre des habitudes quotidiennes, faire vos valises, dresser une liste de courses, etc.\n\nPlutôt faciles, les cookies au beurre de cacahuètes, non ? 😃",
+            "title" : "Avancer pas à pas"
+          },
+          "operation" : "create",
+          "type" : "to-do"
+        },
+        {
+          "attributes" : {
+            "notes" : "Prenez l'habitude de consulter chaque matin la liste Aujourd'hui pour voir ce que vous avez à faire. Et pour les tâches importantes, configurez un rappel pour plus de tranquillité d'esprit.\n\nTouchez ci-dessous le bouton représentant un calendrier, puis configurez un rappel.",
+            "title" : "Configurer des rappels"
+          },
+          "operation" : "create",
+          "type" : "to-do"
+        },
+        {
+          "attributes" : {
+            "notes" : "Les mots-clés vous permettent de personnaliser votre utilisation de Things.\n\nVous pouvez par exemple…\n- Utiliser des mots-clés pour des lieux tels que Bureau ou Maison\n- Ajouter le mot-clé Courses à tous les articles d'une liste de courses\n- Associer le mot-clé Important aux tâches qui sont prioritaires\n- Ajouter au mot-clé Catherine aux tâches sur lesquelles vous travaillez actuellement\n- Créer vos propres mots-clés\n\nPour ajouter un mot-clé, cliquez sur le bouton de mot-clé ci-dessous. Pour afficher toutes les tâches associées à un mot-clé donné, utilisez la fonction de recherche rapide pour les retrouver.",
+            "title" : "Associer des mots-clés à vos tâches"
+          },
+          "operation" : "create",
+          "type" : "to-do"
+        },
+        {
+          "attributes" : {
+            "checklist-items" : [
+              {
+                "attributes" : {
+                  "title" : "Tâche n° 1"
+                },
+                "operation" : "create",
+                "type" : "checklist-item"
+              },
+              {
+                "attributes" : {
+                  "title" : "Tâche n° 2"
+                },
+                "operation" : "create",
+                "type" : "checklist-item"
+              }
+            ],
+            "notes" : "Vous avez créé une tâche, mais vous réalisez qu'elle s'inscrit dans un projet plus complexe ? Pas de problème ! Dans la barre d'outils ci-dessous, touchez ••• et choisissez Convertir.\n\nCes éléments de la liste de pointage seront transformés en tâches dans votre nouveau projet :",
+            "title" : "Convertir une tâche en projet"
+          },
+          "operation" : "create",
+          "type" : "to-do"
+        },
+        {
+          "attributes" : {
+            "notes" : "Vous effectuez sûrement certaines activités tous les deux ou trois jours, toutes les semaines ou tous les mois. Créez une tâche récurrente pour que Things vous envoie un rappel à la bonne date. Vous gagnerez ainsi du temps et pourrez mieux vous organiser.\n\nPour créer une tâche récurrente, appuyez sur ••• dans la barre d'outils ci-dessous, puis choisissez Répéter.",
+            "title" : "Créer des tâches récurrentes"
+          },
+          "operation" : "create",
+          "type" : "to-do"
+        },
+        {
+          "attributes" : {
+            "notes" : "Si vous utilisez Things pour gérer à la fois votre travail et votre vie personnelle, vous voudrez sûrement remettre certaines tâches à plus tard. Cliquez sur le bouton ci-dessous représentant un calendrier, puis choisissez Ce soir.",
+            "title" : "Planifier votre soirée"
+          },
+          "operation" : "create",
+          "type" : "to-do"
+        },
+        {
+          "attributes" : {
+            "notes" : "Vous pouvez utiliser Siri pour ajouter rapidement de nouvelles tâches ou afficher une liste. Pour en savoir plus, rendez-vous dans Réglages Things → Siri.",
+            "title" : "Essayer d'utiliser Siri"
+          },
+          "operation" : "create",
+          "type" : "to-do"
+        },
+        {
+          "attributes" : {
+            "notes" : "Things gère le Markdown et vous permet ainsi de structurer et mettre en forme vos notes.\n\nVoici comment cela fonctionne : pour mettre en évidence un mot, entourez-le d'astérisques, par exemple *important*. Things détecte les astérisques et affiche le mot en italique. Si vous supprimez ces astérisques, le texte s'affiche normalement.\n\nVoici quelques conseils supplémentaires :\n- Utilisez deux astérisques pour mettre du texte en **gras**.\n- Utilisez le signe deux-points pour ::surligner du texte::.\n- Insérez un signe # en début de ligne pour créer un en-tête.\n- Vous pouvez également appuyer deux fois sur un mot pour le sélectionner, puis appuyer sur « Aa » et choisir un style dans la fenêtre surgissante.\n\nPour en savoir plus, consultez notre guide consacré au Markdown : culturedcode.com\/things\/help\/markdown\/",
+            "title" : "Structurer vos notes grâce au Markdown"
+          },
+          "operation" : "create",
+          "type" : "to-do"
+        },
+        {
+          "attributes" : {
+            "title" : "Avant que vous ne partiez…"
+          },
+          "operation" : "create",
+          "type" : "heading"
+        },
+        {
+          "attributes" : {
+            "notes" : "Découvrez en avant-première les dernières fonctionnalités et nouveautés. Suivez-nous sur les réseaux sociaux ou abonnez-vous à notre newsletter : culturedcode.com\/follow\/",
+            "title" : "Être informé de notre actualité"
+          },
+          "operation" : "create",
+          "type" : "to-do"
+        },
+        {
+          "attributes" : {
+            "notes" : "Si vous appréciez Things, merci de laisser un avis sur l'App Store : vos avis comptent beaucoup pour nous !\n\nculturedcode.com\/things\/iphone\/appstore\/",
+            "title" : "Noter l’app"
+          },
+          "operation" : "create",
+          "type" : "to-do"
+        },
+        {
+          "attributes" : {
+            "notes" : "Vous pouvez aussi télécharger l'application sur vos autres appareils. Things se charge de synchroniser vos données. ✨\n\nMac : culturedcode.com\/things\/mac\/appstore\/\niPad : culturedcode.com\/things\/ipad\/appstore\/\nVision : culturedcode.com\/things\/vision\/appstore\/",
+            "title" : "Installez Things sur vos autres appareils"
+          },
+          "operation" : "create",
+          "type" : "to-do"
+        },
+        {
+          "attributes" : {
+            "notes" : "Si vous avez la moindre question, consultez notre site Web, sur lequel figurent de nombreux articles d'assistance. N'hésitez pas à nous envoyer un message, nous sommes à votre service !\n\nculturedcode.com\/things\/support\/",
+            "title" : "Des questions ? Nous sommes à votre service !"
+          },
+          "operation" : "create",
+          "type" : "to-do"
+        }
+      ],
+      "notes" : "Ce projet contient toutes les informations à connaître pour utiliser correctement Things. N'hésitez pas à le modifier : vous pouvez toujours le recréer à partir des réglages.",
+      "title" : "Découvrez Things pour iPhone"
+    },
+    "operation" : "create",
+    "type" : "project"
+  }
+]

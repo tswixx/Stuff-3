@@ -1,0 +1,1217 @@
+{
+    "common": {
+        "imageSuffix": {
+            "type": "CascadingString",
+            "cascade": [
+                [
+                    "light",
+                    ""
+                ],
+                [
+                    "dark",
+                    "-Dark"
+                ]
+            ]
+        }
+    },
+    "task": {
+        "checkboxColor": {
+            "type": "CascadingColor",
+            "cascade": [
+                [
+                    "light",
+                    "#000c1d49"
+                ],
+                [
+                    "dark",
+                    "#ecf4ff63"
+                ],
+                [
+                    "vibrant",
+                    "#777777ff"
+                ],
+                [
+                    "accented",
+                    "#ffffff77"
+                ]
+            ]
+        },
+        "checkboxCompletedColor": {
+            "type": "CascadingColor",
+            "cascade": [
+                [
+                    "light",
+                    "#0056abff"
+                ],
+                [
+                    "dark",
+                    "#5ca5ffff"
+                ],
+                [
+                    "vibrant",
+                    "#ffffffff"
+                ],
+                [
+                    "accented",
+                    "#ffffffff"
+                ]
+            ]
+        },
+        "projectPieColor": {
+            "type": "CascadingColor",
+            "cascade": [
+                [
+                    "light",
+                    "#0056abff"
+                ],
+                [
+                    "dark",
+                    "#5ca5ffff"
+                ],
+                [
+                    "vibrant",
+                    "#777777ff"
+                ],
+                [
+                    "accented",
+                    "#ffffff77"
+                ]
+            ]
+        },
+        "projectPieSomedayColor": {
+            "type": "CascadingColor",
+            "cascade": [
+                [
+                    "light",
+                    "#0009165f"
+                ],
+                [
+                    "dark",
+                    "#ecf4ff63"
+                ],
+                [
+                    "vibrant",
+                    "#777777ff"
+                ],
+                [
+                    "accented",
+                    "#ffffff77"
+                ]
+            ]
+        },
+        "projectPieCompletedColor": {
+            "type": "CascadingColor",
+            "cascade": [
+                [
+                    "light",
+                    "#0056abff"
+                ],
+                [
+                    "dark",
+                    "#5ca5ffff"
+                ],
+                [
+                    "vibrant",
+                    "#ffffffff"
+                ],
+                [
+                    "accented",
+                    "#ffffffff"
+                ]
+            ]
+        },
+        "projectPieCanceledColor": {
+            "type": "CascadingColor",
+            "cascade": [
+                [
+                    "light",
+                    "#0056abff"
+                ],
+                [
+                    "dark",
+                    "#5ca5ffff"
+                ],
+                [
+                    "vibrant",
+                    "#ffffffff"
+                ],
+                [
+                    "accented",
+                    "#ffffffff"
+                ]
+            ]
+        },
+        "titleColor": {
+            "type": "CascadingColor",
+            "cascade": [
+                [
+                    "light",
+                    "#000000ff"
+                ],
+                [
+                    "dark",
+                    "#ffffffff"
+                ],
+                [
+                    "vibrant",
+                    "#ffffffff"
+                ],
+                [
+                    "accented",
+                    "#ffffffff"
+                ]
+            ]
+        },
+        "titleLoggedColor": {
+            "type": "CascadingColor",
+            "cascade": [
+                [
+                    "light",
+                    "#0009165f"
+                ],
+                [
+                    "dark",
+                    "#ecf4ff63"
+                ],
+                [
+                    "vibrant",
+                    "#777777ff"
+                ],
+                [
+                    "accented",
+                    "#ffffff77"
+                ]
+            ]
+        },
+        "titleCompletedColor": {
+            "type": "CascadingColor",
+            "cascade": [
+                [
+                    "light",
+                    "#0009165f"
+                ],
+                [
+                    "dark",
+                    "#ecf4ff63"
+                ],
+                [
+                    "vibrant",
+                    "#777777ff"
+                ],
+                [
+                    "accented",
+                    "#ffffff77"
+                ]
+            ]
+        },
+        "titlePlaceholderColor": {
+            "type": "CascadingColor",
+            "cascade": [
+                [
+                    "light",
+                    "#0009165f"
+                ],
+                [
+                    "dark",
+                    "#ecf4ff63"
+                ],
+                [
+                    "vibrant",
+                    "#777777ff"
+                ],
+                [
+                    "accented",
+                    "#ffffff77"
+                ]
+            ]
+        },
+        "titleRecessedColor": {
+            "type": "CascadingColor",
+            "cascade": [
+                [
+                    "light",
+                    "#0009165f"
+                ],
+                [
+                    "dark",
+                    "#ecf4ff63"
+                ],
+                [
+                    "vibrant",
+                    "#777777ff"
+                ],
+                [
+                    "accented",
+                    "#ffffff77"
+                ]
+            ]
+        },
+        "secondaryTextColor": {
+            "type": "CascadingColor",
+            "cascade": [
+                [
+                    "light",
+                    "#0009165f"
+                ],
+                [
+                    "dark",
+                    "#ecf4ff63"
+                ],
+                [
+                    "vibrant",
+                    "#777777ff"
+                ],
+                [
+                    "accented",
+                    "#ffffff77"
+                ]
+            ]
+        },
+        "secondaryTextLoggedColor": {
+            "type": "CascadingColor",
+            "cascade": [
+                [
+                    "light",
+                    "#0009165f"
+                ],
+                [
+                    "dark",
+                    "#ecf4ff63"
+                ],
+                [
+                    "vibrant",
+                    "#777777ff"
+                ],
+                [
+                    "accented",
+                    "#ffffff77"
+                ]
+            ]
+        },
+        "secondaryTextCompletedColor": {
+            "type": "CascadingColor",
+            "cascade": [
+                [
+                    "light",
+                    "#0009165f"
+                ],
+                [
+                    "dark",
+                    "#ecf4ff63"
+                ],
+                [
+                    "vibrant",
+                    "#777777ff"
+                ],
+                [
+                    "accented",
+                    "#ffffff77"
+                ]
+            ]
+        },
+        "secondaryTextPlaceholderColor": {
+            "type": "CascadingColor",
+            "cascade": [
+                [
+                    "light",
+                    "#0009165f"
+                ],
+                [
+                    "dark",
+                    "#ecf4ff63"
+                ],
+                [
+                    "vibrant",
+                    "#777777ff"
+                ],
+                [
+                    "accented",
+                    "#ffffff77"
+                ]
+            ]
+        },
+        "secondaryTextRecessedColor": {
+            "type": "CascadingColor",
+            "cascade": [
+                [
+                    "light",
+                    "#0009165f"
+                ],
+                [
+                    "dark",
+                    "#ecf4ff63"
+                ],
+                [
+                    "vibrant",
+                    "#777777ff"
+                ],
+                [
+                    "accented",
+                    "#ffffff77"
+                ]
+            ]
+        },
+        "todayIndicatorColor": {
+            "type": "CascadingColor",
+            "cascade": [
+                [
+                    "light",
+                    "#f6d43aff"
+                ],
+                [
+                    "dark",
+                    "#ffdf62fe"
+                ],
+                [
+                    "vibrant",
+                    "#777777ff"
+                ],
+                [
+                    "accented",
+                    "#ffffff77"
+                ]
+            ]
+        },
+        "dailyReviewIndicatorColor": {
+            "type": "CascadingColor",
+            "cascade": [
+                [
+                    "light",
+                    "#f6d43aff"
+                ],
+                [
+                    "dark",
+                    "#ffdf62fe"
+                ],
+                [
+                    "vibrant",
+                    "#b9b9b9ff"
+                ],
+                [
+                    "accented",
+                    "#ffffffb9"
+                ]
+            ]
+        },
+        "eveningIndicatorColor": {
+            "type": "CascadingColor",
+            "cascade": [
+                [
+                    "light",
+                    "#0048ac8e"
+                ],
+                [
+                    "dark",
+                    "#8abbffd1"
+                ],
+                [
+                    "vibrant",
+                    "#777777ff"
+                ],
+                [
+                    "accented",
+                    "#ffffff77"
+                ]
+            ]
+        },
+        "startTextColor": {
+            "type": "CascadingColor",
+            "cascade": [
+                [
+                    "light",
+                    "#00050d95"
+                ],
+                [
+                    "dark",
+                    "#f2f7ffa0"
+                ],
+                [
+                    "vibrant",
+                    "#b9b9b9ff"
+                ],
+                [
+                    "accented",
+                    "#ffffffb9"
+                ]
+            ]
+        },
+        "startBackgroundColor": {
+            "type": "CascadingColor",
+            "cascade": [
+                [
+                    "light",
+                    "#00193d19"
+                ],
+                [
+                    "dark",
+                    "#d7e8ff2a"
+                ],
+                [
+                    "vibrant",
+                    "#4e4e4eff"
+                ],
+                [
+                    "accented",
+                    "#ffffff4e"
+                ]
+            ]
+        },
+        "alarmIndicatorColor": {
+            "type": "CascadingColor",
+            "cascade": [
+                [
+                    "light",
+                    "#0009165f"
+                ],
+                [
+                    "dark",
+                    "#ecf4ff63"
+                ],
+                [
+                    "vibrant",
+                    "#777777ff"
+                ],
+                [
+                    "accented",
+                    "#ffffff77"
+                ]
+            ]
+        },
+        "alarmTextColor": {
+            "type": "CascadingColor",
+            "cascade": [
+                [
+                    "light",
+                    "#0009165f"
+                ],
+                [
+                    "dark",
+                    "#ecf4ff63"
+                ],
+                [
+                    "vibrant",
+                    "#777777ff"
+                ],
+                [
+                    "accented",
+                    "#ffffff77"
+                ]
+            ]
+        },
+        "repeatingBadgeForegroundColor": {
+            "type": "CascadingColor",
+            "cascade": [
+                [
+                    "light",
+                    "#1b61c2ff"
+                ],
+                [
+                    "dark",
+                    "#1b61c2ff"
+                ],
+                [
+                    "vibrant",
+                    "#777777ff"
+                ],
+                [
+                    "accented",
+                    "#ffffff77"
+                ]
+            ]
+        },
+        "repeatingBadgeBackgroundColor": {
+            "type": "CascadingColor",
+            "cascade": [
+                [
+                    "light",
+                    "#cce1ffff"
+                ],
+                [
+                    "dark",
+                    "#cce1ffff"
+                ],
+                [
+                    "vibrant",
+                    "#3b3b3bff"
+                ],
+                [
+                    "accented",
+                    "#ffffff3b"
+                ]
+            ]
+        },
+        "dueDateTextColor": {
+            "type": "CascadingColor",
+            "cascade": [
+                [
+                    "light",
+                    "#0009165f"
+                ],
+                [
+                    "dark",
+                    "#ecf4ff63"
+                ],
+                [
+                    "vibrant",
+                    "#777777ff"
+                ],
+                [
+                    "accented",
+                    "#ffffff77"
+                ]
+            ]
+        },
+        "dueDateCompletedTextColor": {
+            "type": "CascadingColor",
+            "cascade": [
+                [
+                    "light",
+                    "#0009165f"
+                ],
+                [
+                    "dark",
+                    "#ecf4ff63"
+                ],
+                [
+                    "vibrant",
+                    "#777777ff"
+                ],
+                [
+                    "accented",
+                    "#ffffff77"
+                ]
+            ]
+        },
+        "dueDateRedTextColor": {
+            "type": "CascadingColor",
+            "cascade": [
+                [
+                    "light",
+                    "#f90043e6"
+                ],
+                [
+                    "dark",
+                    "#ff4b67fd"
+                ],
+                [
+                    "vibrant",
+                    "#b9b9b9ff"
+                ],
+                [
+                    "accented",
+                    "#ffffffb9"
+                ]
+            ]
+        },
+        "notesIconColor": {
+            "type": "CascadingColor",
+            "cascade": [
+                [
+                    "light",
+                    "#000f253c"
+                ],
+                [
+                    "dark",
+                    "#e3efff40"
+                ],
+                [
+                    "vibrant",
+                    "#777777ff"
+                ],
+                [
+                    "accented",
+                    "#ffffff77"
+                ]
+            ]
+        },
+        "checklistIconColor": {
+            "type": "CascadingColor",
+            "cascade": [
+                [
+                    "light",
+                    "#000f253c"
+                ],
+                [
+                    "dark",
+                    "#e3efff40"
+                ],
+                [
+                    "vibrant",
+                    "#777777ff"
+                ],
+                [
+                    "accented",
+                    "#ffffff77"
+                ]
+            ]
+        },
+        "tagIconColor": {
+            "type": "CascadingColor",
+            "cascade": [
+                [
+                    "light",
+                    "#000f253c"
+                ],
+                [
+                    "dark",
+                    "#e3efff40"
+                ],
+                [
+                    "vibrant",
+                    "#777777ff"
+                ],
+                [
+                    "accented",
+                    "#ffffff77"
+                ]
+            ]
+        }
+    },
+    "list": {
+        "backgroundInk": {
+            "type": "CascadingColor",
+            "cascade": [
+                [
+                    "light",
+                    "#ffffffff"
+                ],
+                [
+                    "dark",
+                    "#1c1c1eff"
+                ],
+                [
+                    "black dark",
+                    "#000000ff"
+                ],
+                [
+                    "vibrant",
+                    "#000000ff"
+                ],
+                [
+                    "accented",
+                    "#00000000"
+                ]
+            ]
+        },
+        "errorTextInk": {
+            "type": "CascadingColor",
+            "cascade": [
+                [
+                    "light",
+                    "#000a1857"
+                ],
+                [
+                    "dark",
+                    "#e7f1ff4b"
+                ],
+                [
+                    "vibrant",
+                    "#474747ff"
+                ],
+                [
+                    "accented",
+                    "#ffffff47"
+                ]
+            ]
+        },
+        "tagInk": {
+            "type": "CascadingColor",
+            "cascade": [
+                [
+                    "light",
+                    "#1b6d4dff"
+                ],
+                [
+                    "dark",
+                    "#e9f5f1ff"
+                ],
+                [
+                    "vibrant",
+                    "#ffffffff"
+                ],
+                [
+                    "accented",
+                    "#ffffffff"
+                ]
+            ]
+        },
+        "tagBadgeInk": {
+            "type": "CascadingColor",
+            "cascade": [
+                [
+                    "light",
+                    "#269c6e4d"
+                ],
+                [
+                    "dark",
+                    "#269c6e73"
+                ],
+                [
+                    "vibrant",
+                    "#4e4e4eff"
+                ],
+                [
+                    "accented",
+                    "#ffffff4e"
+                ]
+            ]
+        },
+        "taskCountInk": {
+            "type": "CascadingColor",
+            "cascade": [
+                [
+                    "light",
+                    "#0009165f"
+                ],
+                [
+                    "dark",
+                    "#ecf4ff63"
+                ],
+                [
+                    "vibrant",
+                    "#777777ff"
+                ],
+                [
+                    "accented",
+                    "#ffffff77"
+                ]
+            ]
+        },
+        "taskCountBadgeInk": {
+            "type": "CascadingColor",
+            "cascade": [
+                [
+                    "",
+                    "#00000000"
+                ]
+            ]
+        },
+        "taskCountDueInk": {
+            "type": "CascadingColor",
+            "cascade": [
+                [
+                    "light",
+                    "#fa1955ff"
+                ],
+                [
+                    "dark",
+                    "#ff6978ff"
+                ],
+                [
+                    "vibrant",
+                    "#ffffffff"
+                ],
+                [
+                    "accented",
+                    "#ffffffff"
+                ]
+            ]
+        },
+        "taskCountDueBadgeInk": {
+            "type": "CascadingColor",
+            "cascade": [
+                [
+                    "light",
+                    "#fa195540"
+                ],
+                [
+                    "dark",
+                    "#fd4b6680"
+                ],
+                [
+                    "vibrant",
+                    "#4e4e4eff"
+                ],
+                [
+                    "accented",
+                    "#ffffff4e"
+                ]
+            ]
+        },
+        "headerPlaceholderIconInk": {
+            "type": "CascadingColor",
+            "cascade": [
+                [
+                    "light",
+                    "#0009165f"
+                ],
+                [
+                    "dark",
+                    "#ecf4ff63"
+                ],
+                [
+                    "vibrant",
+                    "#777777ff"
+                ],
+                [
+                    "accented",
+                    "#ffffff77"
+                ]
+            ]
+        },
+        "headerProjectInk": {
+            "type": "CascadingColor",
+            "cascade": [
+                [
+                    "light",
+                    "#0056abff"
+                ],
+                [
+                    "dark",
+                    "#5ca5ffff"
+                ],
+                [
+                    "vibrant",
+                    "#777777ff"
+                ],
+                [
+                    "accented",
+                    "#ffffff77"
+                ]
+            ]
+        },
+        "headerLaterProjectInk": {
+            "type": "CascadingColor",
+            "cascade": [
+                [
+                    "light",
+                    "#0009165f"
+                ],
+                [
+                    "dark",
+                    "#ecf4ff63"
+                ],
+                [
+                    "vibrant",
+                    "#777777ff"
+                ],
+                [
+                    "accented",
+                    "#ffffff77"
+                ]
+            ]
+        },
+        "headerAreaInk": {
+            "type": "CascadingColor",
+            "cascade": [
+                [
+                    "light",
+                    "#269c6ebf"
+                ],
+                [
+                    "dark",
+                    "#7dc4a8ff"
+                ],
+                [
+                    "vibrant",
+                    "#777777ff"
+                ],
+                [
+                    "accented",
+                    "#ffffff77"
+                ]
+            ]
+        },
+        "headerTagInk": {
+            "type": "CascadingColor",
+            "cascade": [
+                [
+                    "light",
+                    "#000e218f"
+                ],
+                [
+                    "dark",
+                    "#edf4ffc1"
+                ],
+                [
+                    "vibrant",
+                    "#777777ff"
+                ],
+                [
+                    "accented",
+                    "#ffffff77"
+                ]
+            ]
+        },
+        "projectHeadingInk": {
+            "type": "CascadingColor",
+            "cascade": [
+                [
+                    "light",
+                    "#0056abff"
+                ],
+                [
+                    "dark",
+                    "#5ca5ffff"
+                ],
+                [
+                    "vibrant",
+                    "#777777ff"
+                ],
+                [
+                    "accented",
+                    "#ffffff77"
+                ]
+            ]
+        },
+        "itemNewInTodayInk": {
+            "type": "CascadingColor",
+            "cascade": [
+                [
+                    "light",
+                    "#f6d43aff"
+                ],
+                [
+                    "dark",
+                    "#fede61ff"
+                ],
+                [
+                    "vibrant",
+                    "#b9b9b9ff"
+                ],
+                [
+                    "accented",
+                    "#ffffffb9"
+                ]
+            ]
+        },
+        "itemWhenTextInk": {
+            "type": "CascadingColor",
+            "cascade": [
+                [
+                    "light",
+                    "#0009165f"
+                ],
+                [
+                    "dark",
+                    "#ecf4ff63"
+                ],
+                [
+                    "vibrant",
+                    "#777777ff"
+                ],
+                [
+                    "accented",
+                    "#ffffff77"
+                ]
+            ]
+        },
+        "itemIconInk": {
+            "type": "CascadingColor",
+            "cascade": [
+                [
+                    "light",
+                    "#0009165f"
+                ],
+                [
+                    "dark",
+                    "#ecf4ff63"
+                ],
+                [
+                    "vibrant",
+                    "#777777ff"
+                ],
+                [
+                    "accented",
+                    "#ffffff77"
+                ]
+            ]
+        },
+        "itemIconDueInk": {
+            "type": "CascadingColor",
+            "cascade": [
+                [
+                    "light",
+                    "#fa1955ff"
+                ],
+                [
+                    "dark",
+                    "#fd4b66ff"
+                ],
+                [
+                    "vibrant",
+                    "#777777ff"
+                ],
+                [
+                    "accented",
+                    "#ffffff77"
+                ]
+            ]
+        },
+        "verticalDividerInk": {
+            "type": "CascadingColor",
+            "cascade": [
+                [
+                    "light",
+                    "#00163513"
+                ],
+                [
+                    "dark",
+                    "#cce2ff1f"
+                ],
+                [
+                    "vibrant",
+                    "#ffffff26"
+                ],
+                [
+                    "accented",
+                    "#ffffff1b"
+                ]
+            ]
+        },
+        "timelineHeaderTextInk": {
+            "type": "CascadingColor",
+            "cascade": [
+                [
+                    "light",
+                    "#0009165f"
+                ],
+                [
+                    "dark",
+                    "#ecf4ff63"
+                ],
+                [
+                    "vibrant",
+                    "#777777ff"
+                ],
+                [
+                    "accented",
+                    "#ffffff77"
+                ]
+            ]
+        },
+        "timelineHeaderLineInk": {
+            "type": "CascadingColor",
+            "cascade": [
+                [
+                    "light",
+                    "#00163513"
+                ],
+                [
+                    "dark",
+                    "#cce2ff1f"
+                ],
+                [
+                    "vibrant",
+                    "#ffffff26"
+                ],
+                [
+                    "accented",
+                    "#ffffff1b"
+                ]
+            ]
+        }
+    },
+    "complication": {
+        "primaryInk": {
+            "type": "CascadingColor",
+            "cascade": [
+                [
+                    "light",
+                    "#000000ff"
+                ],
+                [
+                    "dark",
+                    "#ffffffff"
+                ],
+                [
+                    "vibrant",
+                    "#ffffffff"
+                ],
+                [
+                    "accented",
+                    "#ffffffff"
+                ]
+            ]
+        },
+        "secondaryInk": {
+            "type": "CascadingColor",
+            "cascade": [
+                [
+                    "light",
+                    "#00000080"
+                ],
+                [
+                    "dark",
+                    "#ffffff80"
+                ],
+                [
+                    "vibrant",
+                    "#777777ff"
+                ],
+                [
+                    "accented",
+                    "#ffffff77"
+                ]
+            ]
+        },
+        "hardAccentInk": {
+            "type": "CascadingColor",
+            "cascade": [
+                [
+                    "light",
+                    "#4f91fbff"
+                ],
+                [
+                    "dark",
+                    "#4f91fbff"
+                ],
+                [
+                    "vibrant",
+                    "#ffffffff"
+                ],
+                [
+                    "accented",
+                    "#ffffffff"
+                ]
+            ]
+        },
+        "hardAccentInk_isAccented": {
+            "type": "CascadingBoolean",
+            "cascade": [
+                [
+                    "",
+                    false
+                ],
+                [
+                    "accented",
+                    true
+                ]
+            ]
+        },
+        "softAccentInk": {
+            "type": "CascadingColor",
+            "cascade": [
+                [
+                    "light",
+                    "#4f91fbff"
+                ],
+                [
+                    "dark",
+                    "#4f91fbff"
+                ],
+                [
+                    "vibrant",
+                    "#777777ff"
+                ],
+                [
+                    "accented",
+                    "#ffffffff"
+                ]
+            ]
+        },
+        "softAccentInk_isAccented": {
+            "type": "CascadingBoolean",
+            "cascade": [
+                [
+                    "",
+                    false
+                ],
+                [
+                    "accented",
+                    true
+                ]
+            ]
+        }
+    }
+}

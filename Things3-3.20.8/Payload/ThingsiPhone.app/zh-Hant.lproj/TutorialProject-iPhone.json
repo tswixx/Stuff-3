@@ -1,0 +1,356 @@
+[
+  {
+    "attributes" : {
+      "items" : [
+        {
+          "attributes" : {
+            "title" : "瞭解基本用法"
+          },
+          "operation" : "create",
+          "type" : "heading"
+        },
+        {
+          "attributes" : {
+            "notes" : "您正在查看一件待辦事項！點按左側的複選框以完成。完成的待辦事項會集合在專案底部。",
+            "title" : "輕點此件待辦事項"
+          },
+          "operation" : "create",
+          "type" : "to-do"
+        },
+        {
+          "attributes" : {
+            "notes" : "輪到您了 – 將這件待辦事項折疊收起，然後輕點藍色「+」按鈕。",
+            "title" : "建立新待辦事項"
+          },
+          "operation" : "create",
+          "type" : "to-do"
+        },
+        {
+          "attributes" : {
+            "notes" : "點按底下的行事曆按鍵，以規劃何時將執行這件待辦事項。選擇今天。",
+            "title" : "將這件待辦事項置於「今天」"
+          },
+          "operation" : "create",
+          "type" : "to-do"
+        },
+        {
+          "attributes" : {
+            "notes" : "再次點按行事曆按鈕，不過這一次，選擇一個未來的日期。當該日期到來時，它將自動出現在您的今天清單中。\n\n在專案中，安排在稍後處理的代辦事項會顯示在底部。\n\n提示：在黑色彈出視窗中下拉以顯示鍵盤，接著您便可以輸入日期與時間。",
+            "title" : "將這件待辦事項排到將來處理"
+          },
+          "operation" : "create",
+          "type" : "to-do"
+        },
+        {
+          "attributes" : {
+            "notes" : "若要重新整理清單，只需按住待辦事項並將其拖曳到要放置的地方即可。",
+            "title" : "重新為待辦事項排序"
+          },
+          "operation" : "create",
+          "type" : "to-do"
+        },
+        {
+          "attributes" : {
+            "notes" : "處理更多內容！離開這個專案並返回您的清單，然後輕點藍色「+」按鈕以添加自己的專案。",
+            "title" : "建立專案"
+          },
+          "operation" : "create",
+          "type" : "to-do"
+        },
+        {
+          "attributes" : {
+            "notes" : "為您的生活的每個方面建立一個領域，例如：工作、家庭、財務等等。您可以將專案拉到這些領域下，以清楚分類。\n\n現在先不管專案，前往您的清單，然後點按藍色「+」按鈕以建立您的第一個領域。\n\n領域與專案不同，您永遠不會「完成」一個領域。",
+            "title" : "透過領域整理"
+          },
+          "operation" : "create",
+          "type" : "to-do"
+        },
+        {
+          "attributes" : {
+            "notes" : "以上是您所必須知道的資訊，現在就開始添加自己的專案與待辦事項吧！\n\n您可以隨時返回這個專案以學習以下更多的進階功能。專案完成後，點按頂端表示進度的圓圈將其標記為完成。\n\n我們希望您喜歡 Things！",
+            "title" : "好了！"
+          },
+          "operation" : "create",
+          "type" : "to-do"
+        },
+        {
+          "attributes" : {
+            "title" : "調整您的設定"
+          },
+          "operation" : "create",
+          "type" : "heading"
+        },
+        {
+          "attributes" : {
+            "notes" : "您可以將行事曆與 Things 連線，並查看所有的事件與待辦事項。前往 Things 的「設定」 → 「行事曆事件」將其打開。",
+            "title" : "顯示您的行事曆事件"
+          },
+          "operation" : "create",
+          "type" : "to-do"
+        },
+        {
+          "attributes" : {
+            "checklist-items" : [
+              {
+                "attributes" : {
+                  "title" : "打開 Safari"
+                },
+                "operation" : "create",
+                "type" : "checklist-item"
+              },
+              {
+                "attributes" : {
+                  "title" : "點按共享按鍵"
+                },
+                "operation" : "create",
+                "type" : "checklist-item"
+              },
+              {
+                "attributes" : {
+                  "title" : "在圖示那排查找 Things"
+                },
+                "operation" : "create",
+                "type" : "checklist-item"
+              },
+              {
+                "attributes" : {
+                  "title" : "如果您看不到 Things，點按「更多」以尋找"
+                },
+                "operation" : "create",
+                "type" : "checklist-item"
+              }
+            ],
+            "notes" : "Things 的共享擴展讓您可以快速地從其他應用程式建立待辦事項。\n\n啟用方式：",
+            "title" : "啟用共享擴展"
+          },
+          "operation" : "create",
+          "type" : "to-do"
+        },
+        {
+          "attributes" : {
+            "notes" : "小工具讓您可以從您的主頁面或鎖定畫面快速查看您的清單並建立待辦事項。\n\n從您的主頁面：\n1. 點按 & 按住任何應用程式圖示並選取「編輯主頁面」\n2. 從頁面最上方點按「+」按鍵\n3. 搜尋 Things 並添加小工具\n4. 點按小工具以將其翻面，接著選擇要顯示哪個清單\n\n在您的鎖定畫面中：\n1. 將 iPhone 上鎖\n2. 點按並按住您的桌布\n3. 點按「自訂」\n4. 點按鎖定畫面\n5. 點按一個位於時鐘上方或下方的矩形\n6. 查詢 Things 並添加小工具\n7. 若小工具顯示清單，點按以選擇要顯示哪個清單",
+            "title" : "添加一些小工具"
+          },
+          "operation" : "create",
+          "type" : "to-do"
+        },
+        {
+          "attributes" : {
+            "notes" : "Things Cloud 可以將您的待辦事項同步保留在 Mac、iPad、iPhone、Watch 和 Vision Pro 上。前往 Things 的「設定」 →「 Things Cloud」建立免費帳戶。\n\n即使您僅使用一台裝置，仍須建立 Things Cloud 帳戶以安全地備份資料。",
+            "title" : "保持裝置同步"
+          },
+          "operation" : "create",
+          "type" : "to-do"
+        },
+        {
+          "attributes" : {
+            "title" : "提高工作效率"
+          },
+          "operation" : "create",
+          "type" : "heading"
+        },
+        {
+          "attributes" : {
+            "checklist-items" : [
+              {
+                "attributes" : {
+                  "title" : "向上拖動，在想要的地方建立待辦事項"
+                },
+                "operation" : "create",
+                "type" : "checklist-item"
+              },
+              {
+                "attributes" : {
+                  "title" : "將其拖曳到專案左側邊緣以建立一個標目（您會看到虛線出現）"
+                },
+                "operation" : "create",
+                "type" : "checklist-item"
+              }
+            ],
+            "notes" : "您在頁面下方看到的藍色按鈕，具有無比強大的功能 – 它的作用是移動！",
+            "title" : "拖動加號按鈕！"
+          },
+          "operation" : "create",
+          "type" : "to-do"
+        },
+        {
+          "attributes" : {
+            "notes" : "無論在哪個清單中，都可以快速在收件箱中添加代辦事項。先拖曳加號按鈕，再將其放置到出現在左側的收件箱捷徑中。",
+            "title" : "快速添加到收件箱"
+          },
+          "operation" : "create",
+          "type" : "to-do"
+        },
+        {
+          "attributes" : {
+            "notes" : "想要快速將一件待辦事項延期嗎？\n將其向右滑 →\n\n想要一次編輯多筆待辦事項嗎？\n將其向左滑 ←\n\n將這件待辦事項折疊收起後試試。",
+            "title" : "滑動以快速行動"
+          },
+          "operation" : "create",
+          "type" : "to-do"
+        },
+        {
+          "attributes" : {
+            "notes" : "透過「快速查找」功能可以非常方便地查找內容。\n\n將待辦事項折疊收起，捲動到專案頂端，然後下拉以顯示搜尋。\n\n然後只要開始輸入清單名稱、專案、待辦事項或標籤，就可以立即呈現查找結果。",
+            "title" : "搜尋與瀏覽"
+          },
+          "operation" : "create",
+          "type" : "to-do"
+        },
+        {
+          "attributes" : {
+            "checklist-items" : [
+              {
+                "attributes" : {
+                  "title" : "將烤箱預熱至 350ºF (175ºC)"
+                },
+                "operation" : "create",
+                "type" : "checklist-item"
+              },
+              {
+                "attributes" : {
+                  "title" : "加入 1 杯花生醬、1 杯白糖和 1 顆蛋，以電動攪拌機混合攪拌均勻至光滑"
+                },
+                "operation" : "create",
+                "type" : "checklist-item"
+              },
+              {
+                "attributes" : {
+                  "title" : "整成小圓糰放置在烤盤上，以叉子壓成圓餅狀並壓出縱橫交錯的格子圖案"
+                },
+                "operation" : "create",
+                "type" : "checklist-item"
+              },
+              {
+                "attributes" : {
+                  "title" : "放入烤箱中烤 10 分鐘，接著冷卻 2 分鐘"
+                },
+                "operation" : "create",
+                "type" : "checklist-item"
+              }
+            ],
+            "notes" : "透過添加檢查清單將待辦事項分成許多小步驟。可以用來追蹤日常事物、打包行李、製作購物清單等等。\n\n您萬萬沒想到製作花生醬餅乾竟是如此簡單！😃",
+            "title" : "逐步操作"
+          },
+          "operation" : "create",
+          "type" : "to-do"
+        },
+        {
+          "attributes" : {
+            "notes" : "每天一早查看「今天」清單以查看日程安排，是一個非常好的習慣。然而，針對那些絕對不可錯過的待辦事項，設置提醒則可以讓您高枕無憂。\n\n點按下方的行事曆按鈕，按下「添加提醒」並設置時間。",
+            "title" : "設置適時提醒"
+          },
+          "operation" : "create",
+          "type" : "to-do"
+        },
+        {
+          "attributes" : {
+            "notes" : "您可以透過標籤在 Things 中自訂工作流程。\n\n例如，您可以…\n- 使用標籤標記地點，例如：「辦公室」或「住家」。\n- 標記所有日常「雜事」。\n- 使用「重要」標籤標出優先待辦事項。\n- 標記正在和「大明」一起處理的事。\n- 或者您也可以自己發明想用的標籤。\n\n要新增標籤時，請輕點下面的標籤按鈕。若要查看所有添加了特定標籤的待辦事項，請使用「快速查找」加以搜尋。",
+            "title" : "為待辦事項添加標籤"
+          },
+          "operation" : "create",
+          "type" : "to-do"
+        },
+        {
+          "attributes" : {
+            "checklist-items" : [
+              {
+                "attributes" : {
+                  "title" : "待辦事項 #1"
+                },
+                "operation" : "create",
+                "type" : "checklist-item"
+              },
+              {
+                "attributes" : {
+                  "title" : "待辦事項 #2"
+                },
+                "operation" : "create",
+                "type" : "checklist-item"
+              }
+            ],
+            "notes" : "有時候您可能先建立了一件待辦事項，後來又發現它其實是個更複雜的專案。沒問題！從下方工具列中，按下 ••• 並選擇「轉成專案」。\n\n這些檢查清單內的項目會自動變成新專案中的待辦事項：",
+            "title" : "轉成專案"
+          },
+          "operation" : "create",
+          "type" : "to-do"
+        },
+        {
+          "attributes" : {
+            "notes" : "有些事情每隔幾天、幾星期或幾個月便得重複進行。建立重複待辦事項，讓 Things 到時自動提醒您。這將會替您省下許多時間，並規律地完成事項。\n\n要建立重複待辦事項，請點按下方工具列中的••• 並選取「重複」。",
+            "title" : "定期重複進行待辦事項"
+          },
+          "operation" : "create",
+          "type" : "to-do"
+        },
+        {
+          "attributes" : {
+            "notes" : "當您使用 Things 來管理工作與個人生活時，您可能會需要將一些待辦事項設置為今天稍後處理。點按下方的行事曆按鈕並選擇「今晚」。",
+            "title" : "規劃您的夜晚"
+          },
+          "operation" : "create",
+          "type" : "to-do"
+        },
+        {
+          "attributes" : {
+            "notes" : "您可以利用 Siri 快速添加新待辦事項或顯示一份清單。前往 Things 的「設定」 → 「Siri」以進一步瞭解。",
+            "title" : "試著使用 Siri"
+          },
+          "operation" : "create",
+          "type" : "to-do"
+        },
+        {
+          "attributes" : {
+            "notes" : "Things 可支援使用 Markdown 以為您的備註增添架構和樣式。\n\n其用法如下：若要強調某個字詞，請將該字詞兩邊加上星號，像這樣：*強調*。Things 會偵測到這個標記，將該字詞顯示為斜體。如果移除這些星號，該字詞就會恢復正常。\n\n以下是其他一些提示：\n- 使用兩個星號，會將文字設為**粗體**。\n- 使用冒號，會將::文字亮顯::。\n- 在行首插入「#」，就變成標題。\n- 您也可以輕點兩下選取某個字，接著點選「Aa」，然後在彈出的視窗中選擇樣式。\n\n若要瞭解詳情，請查看我們的 Markdown 指南：culturedcode.com\/things\/help\/markdown\/",
+            "title" : "使用 Markdown 為您的備註增添結構"
+          },
+          "operation" : "create",
+          "type" : "to-do"
+        },
+        {
+          "attributes" : {
+            "title" : "在開始之前…"
+          },
+          "operation" : "create",
+          "type" : "heading"
+        },
+        {
+          "attributes" : {
+            "notes" : "從社群網站關注我們，或者訂閱我們的電子報，率先得知本應用程式的最新功能與開發情形：culturedcode.com\/follow\/",
+            "title" : "隨時掌握消息"
+          },
+          "operation" : "create",
+          "type" : "to-do"
+        },
+        {
+          "attributes" : {
+            "notes" : "如果您喜歡 Things，請在 App Store 中留下點評 – 好康逗相報！\n\nculturedcode.com\/things\/iphone\/appstore\/",
+            "title" : "為應用程式評分"
+          },
+          "operation" : "create",
+          "type" : "to-do"
+        },
+        {
+          "attributes" : {
+            "notes" : "您也可以為您的其他裝置取得這個應用程式。Things 自動將一切同步。✨\n\nMac: culturedcode.com\/things\/mac\/appstore\/\niPad: culturedcode.com\/things\/ipad\/appstore\/\nVision: culturedcode.com\/things\/vision\/appstore\/",
+            "title" : "為您的其他裝置取得 Things"
+          },
+          "operation" : "create",
+          "type" : "to-do"
+        },
+        {
+          "attributes" : {
+            "notes" : "如果您有任何問題，我們的網站上有許多技術支援的文章。您也可以留言給我們，我們很樂意提供任何幫助。\n\nculturedcode.com\/things\/support\/",
+            "title" : "有問題嗎？我們很樂意提供協助！"
+          },
+          "operation" : "create",
+          "type" : "to-do"
+        }
+      ],
+      "notes" : "這個專案為您顯示新手上路所需的一切資訊，不要遲疑，隨意動手試試，您可以隨時從設定中建立一個新專案。",
+      "title" : "認識 iPhone 版的 Things"
+    },
+    "operation" : "create",
+    "type" : "project"
+  }
+]

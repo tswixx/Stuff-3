@@ -1,0 +1,356 @@
+[
+  {
+    "attributes" : {
+      "items" : [
+        {
+          "attributes" : {
+            "title" : "基本を学ぶ"
+          },
+          "operation" : "create",
+          "type" : "heading"
+        },
+        {
+          "attributes" : {
+            "notes" : "今見ているのはTo-Doです！左のチェックボックスをタップして完了してください。完了済みのTo-Doがプロジェクトの下に集められます。",
+            "title" : "このTo-Doをタップしてください"
+          },
+          "operation" : "create",
+          "type" : "to-do"
+        },
+        {
+          "attributes" : {
+            "notes" : "あなたの番です。このTo-Doを閉じてから、ブルーの“+”ボタンをタップしてください。",
+            "title" : "新規To-Doを作成"
+          },
+          "operation" : "create",
+          "type" : "to-do"
+        },
+        {
+          "attributes" : {
+            "notes" : "下のカレンダーボタンをタップして、このTo-Doをいつするか計画しましょう。“今日”を選択してみてください。",
+            "title" : "このTo-Doを“今日”に追加"
+          },
+          "operation" : "create",
+          "type" : "to-do"
+        },
+        {
+          "attributes" : {
+            "notes" : "カレンダーボタンをもう一度タップして、今度は少し先の日付を選択してみましょう。To-Doはその日が来ると、“今日”のリストに自動的に表示されます。\n\nプロジェクト内では、後の日付に予定されているTo-Doは下の方に表示されます。\n\nヒント：黒いポップオーバーを下にプルしてキーボードを表示すると、日付と時刻を入力できます。",
+            "title" : "このTo-Doを後でするよう計画する"
+          },
+          "operation" : "create",
+          "type" : "to-do"
+        },
+        {
+          "attributes" : {
+            "notes" : "リストを並べ替えるには、To-Doをタップして押したままにし、移動したい位置にドラッグしてください。",
+            "title" : "To-Doの順番を変更"
+          },
+          "operation" : "create",
+          "type" : "to-do"
+        },
+        {
+          "attributes" : {
+            "notes" : "挑戦してみましょう！このプロジェクトを離れて、リストに戻ってください。それから、ブルーの“+”ボタンをタップして、自分のプロジェクトを追加してみましょう。",
+            "title" : "プロジェクトを作成"
+          },
+          "operation" : "create",
+          "type" : "to-do"
+        },
+        {
+          "attributes" : {
+            "notes" : "あなたの生活のそれぞれの分野に“仕事”、“家族”、“ファイナンス”など、“エリア”を作成しましょう。作成したプロジェクトをそれらのエリア別に分類しておくと整理が簡単になります。\n\nこのプロジェクトを終了してリストに戻り、ブルーの“+”ボタンをタップして、最初のエリアを作成してみましょう。\n\nプロジェクトとは違って、エリアは完了することがありません。",
+            "title" : "エリアで整理"
+          },
+          "operation" : "create",
+          "type" : "to-do"
+        },
+        {
+          "attributes" : {
+            "notes" : "これで基本的な機能についての説明を終了します。どうぞプロジェクトやTo-Doを自由に追加してください。\n\n以下の高度な機能についてご覧になりたい時は、いつでもこのプロジェクトに戻ってきてください。プロジェクトを終了する時、上の進行状況リングをタップすると、完了としてマークできます。\n\nThingsを楽しくご利用くださいね！",
+            "title" : "完了です！"
+          },
+          "operation" : "create",
+          "type" : "to-do"
+        },
+        {
+          "attributes" : {
+            "title" : "設定を調整する"
+          },
+          "operation" : "create",
+          "type" : "heading"
+        },
+        {
+          "attributes" : {
+            "notes" : "カレンダーをThingsに接続して、すべてのイベントとTo-Doを一緒に表示することができます。Thingsの設定 → カレンダーイベントと進み、オンにしてください。",
+            "title" : "カレンダーイベントを表示"
+          },
+          "operation" : "create",
+          "type" : "to-do"
+        },
+        {
+          "attributes" : {
+            "checklist-items" : [
+              {
+                "attributes" : {
+                  "title" : "Safariを開きます"
+                },
+                "operation" : "create",
+                "type" : "checklist-item"
+              },
+              {
+                "attributes" : {
+                  "title" : "共有ボタンをタップします"
+                },
+                "operation" : "create",
+                "type" : "checklist-item"
+              },
+              {
+                "attributes" : {
+                  "title" : "アプリアイコンの行でThingsを探してください"
+                },
+                "operation" : "create",
+                "type" : "checklist-item"
+              },
+              {
+                "attributes" : {
+                  "title" : "Thingsが表示されない場合は、“その他”をタップして見つけてください"
+                },
+                "operation" : "create",
+                "type" : "checklist-item"
+              }
+            ],
+            "notes" : "Thingsの共有機能拡張を使用すると、他のAppからすばやくTo-Doを作成できます。\n\n有効にするには：",
+            "title" : "共有機能拡張を有効にする"
+          },
+          "operation" : "create",
+          "type" : "to-do"
+        },
+        {
+          "attributes" : {
+            "notes" : "ウィジェットを使うと、ホーム画面やロック画面からすばやく、リストを表示したり、To-Doを作成できます。\n\nホーム画面から:\n1. 任意のアプリアイコンを長押しし、“ホーム画面を編集”を選択します\n2. 画面左上から “+” ボタンをタップします\n3. “Things”を検索し、ウィジェットを追加します\n4. ウィジェットをタップして反転し、表示したいリストを選択します\n\nロック画面から:\n1. iPhoneをロックします\n2. 壁紙を長押しします\n3. “カスタマイズ”をタップします\n4. ロック画面をタップします\n5. 時計の上または下にある長方形の１つをタップします\n6. “Things”を見つけてウィジェットを追加します\n7. ウィジェットがリストを表示したらタップして、表示したいリストを選択してください",
+            "title" : "ウィジェットを追加する"
+          },
+          "operation" : "create",
+          "type" : "to-do"
+        },
+        {
+          "attributes" : {
+            "notes" : "Things Cloudを利用すると、作成したTo-DoをMac、iPad、iPhone、Watch、Vision Proで同期しておけます。Thingsの“設定” → Things Cloudと進むと、無料アカウントを作成できます。\n\nデバイスが1台しかない場合でも、Things Cloudを作成することをお勧めします。作成することで、データを安全にバックアップしておけるからです。",
+            "title" : "デバイスを同期"
+          },
+          "operation" : "create",
+          "type" : "to-do"
+        },
+        {
+          "attributes" : {
+            "title" : "仕事効率を上げる"
+          },
+          "operation" : "create",
+          "type" : "heading"
+        },
+        {
+          "attributes" : {
+            "checklist-items" : [
+              {
+                "attributes" : {
+                  "title" : "To-Doを作成したい好きな場所にドラッグできます"
+                },
+                "operation" : "create",
+                "type" : "checklist-item"
+              },
+              {
+                "attributes" : {
+                  "title" : "このプロジェクトの左端にドラッグすると、見出しを作成できます (点線が表示されるのが見えるでしょう)"
+                },
+                "operation" : "create",
+                "type" : "checklist-item"
+              }
+            ],
+            "notes" : "画面一番下にあるこのブルーのボタンは、見た目以上にパワフルです。なんと、移動させることができます！",
+            "title" : "“＋”ボタンをドラッグ！"
+          },
+          "operation" : "create",
+          "type" : "to-do"
+        },
+        {
+          "attributes" : {
+            "notes" : "どのリストからでも、インボックスにTo-Doをすばやく追加できます。“＋”ボタンをドラッグして開始し、左側に表示されるインボックスショートカットにドロップしてください。",
+            "title" : "“インボックス”にすばやく追加"
+          },
+          "operation" : "create",
+          "type" : "to-do"
+        },
+        {
+          "attributes" : {
+            "notes" : "To-Doをすばやく延期するには？\n→ To-Doを右にスワイプ\n\n複数のTo-Doを1度に編集するには？\n← それらを左にスワイプ\n\nこのTo-Doを閉じて、やってみましょう。",
+            "title" : "スワイプしてクイックアクション"
+          },
+          "operation" : "create",
+          "type" : "to-do"
+        },
+        {
+          "attributes" : {
+            "notes" : "“クイック検索”を使用すると、なんでも超簡単に見つけられます。\n\nこのTo-Doを閉じてプロジェクトの上にスクロールし、下にプルして検索を表示してください。\n\nそこに何か、例えば、リスト、プロジェクト、To-Do、タグなどの名前をタイプし始めると、すぐにその場所に移動します。",
+            "title" : "検索と移動"
+          },
+          "operation" : "create",
+          "type" : "to-do"
+        },
+        {
+          "attributes" : {
+            "checklist-items" : [
+              {
+                "attributes" : {
+                  "title" : "オーブンを350ºF (175ºC) に予熱します"
+                },
+                "operation" : "create",
+                "type" : "checklist-item"
+              },
+              {
+                "attributes" : {
+                  "title" : "ピーナツバター1カップ、白砂糖1カップ、卵1つを電動ミキサーで滑らかなクリーム状になるまでよく混ぜます"
+                },
+                "operation" : "create",
+                "type" : "checklist-item"
+              },
+              {
+                "attributes" : {
+                  "title" : "小さなボール状にしてベーキングシートに並べたら、フォークで平らにして十文字の模様を入れてください"
+                },
+                "operation" : "create",
+                "type" : "checklist-item"
+              },
+              {
+                "attributes" : {
+                  "title" : "オーブンで10分焼いてから、2分冷まします"
+                },
+                "operation" : "create",
+                "type" : "checklist-item"
+              }
+            ],
+            "notes" : "To-Doを小さなステップに分けて、チェックリストを追加してみましょう。毎日の日課、スーツケースを詰める、買い物リストなど、さまざまな進行状況を追っていくのに便利です。\n\nピーナツバタークッキーがこんなに簡単に作れるってご存じでしたか？😃",
+            "title" : "手順を追う"
+          },
+          "operation" : "create",
+          "type" : "to-do"
+        },
+        {
+          "attributes" : {
+            "notes" : "毎朝予定を確認するために今日のリストをチェックするのはいい習慣ですね。しかし、絶対に忘れてはいけないTo-Doにリマインダーを設定しておけばもっと安心です。\n\n下のカレンダーボタンをタップしてから“リマインダーを追加”をタップして、時刻を設定してみましょう。",
+            "title" : "時間指定のリマインダーを設定"
+          },
+          "operation" : "create",
+          "type" : "to-do"
+        },
+        {
+          "attributes" : {
+            "notes" : "タグを使用して、Thingsのワークフローをカスタマイズしましょう。\n\n例えば…\n- “仕事”、“プライベート”などシーンに応じてタグを使用できます\n- さまざまな“用事”をタグしておけます\n- “重要”のタグをつけて優先したいTo-Doを区別できます\n- “ケイトさん”とタグして、共同作業している項目をタグできます\n- または、自由に自分だけのタグを作成してください\n\nタグを追加するには、下のタグボタンをクリックしてください。特定のタグを付けたTo-Doをすべて表示するには、“クイック検索”を使って検索してください。",
+            "title" : "To-Doをタグ"
+          },
+          "operation" : "create",
+          "type" : "to-do"
+        },
+        {
+          "attributes" : {
+            "checklist-items" : [
+              {
+                "attributes" : {
+                  "title" : "To-Do #1"
+                },
+                "operation" : "create",
+                "type" : "checklist-item"
+              },
+              {
+                "attributes" : {
+                  "title" : "To-Do #2"
+                },
+                "operation" : "create",
+                "type" : "checklist-item"
+              }
+            ],
+            "notes" : "To-Doを作成した後で、実際にはそれがもっと複雑なプロジェクトだと気づくことが時にはありますね。ご心配なく！下のツールバーから“•••”をタップして、“変換”を選択してください。\n\nこれらのチェックリストの項目は新規プロジェクトでTo-Doになります：",
+            "title" : "プロジェクトに変換"
+          },
+          "operation" : "create",
+          "type" : "to-do"
+        },
+        {
+          "attributes" : {
+            "notes" : "数日、数週間、数か月ごとなど、定期的に繰り返し実行することってありますよね。繰り返しTo-Doを作成すると、Thingsが自動的にその日にリマインドしてくれます。これは時間の節約になるだけでなく、着実に達成する助けになります。\n\n繰り返しTo-Doを作成するには、下のツールバーから ••• をタップして、“繰り返す”を選択してください。",
+            "title" : "To-Doを繰り返しにする"
+          },
+          "operation" : "create",
+          "type" : "to-do"
+        },
+        {
+          "attributes" : {
+            "notes" : "仕事とプライベートの両方を管理するためにThingsを使用する場合、何件かのTo-Doを後でするように設定しておくと便利なことがあるでしょう。下のカレンダーボタンをタップして、“今夜”を選択してください。",
+            "title" : "アフター5を計画"
+          },
+          "operation" : "create",
+          "type" : "to-do"
+        },
+        {
+          "attributes" : {
+            "notes" : "Siriを使って、すばやく新規To-Doを追加したり、リストを表示することができます。Thingsの“設定” → “Siri”と進み、詳細をご覧ください。",
+            "title" : "Siriを使ってみる"
+          },
+          "operation" : "create",
+          "type" : "to-do"
+        },
+        {
+          "attributes" : {
+            "notes" : "Thingsはメモに構成とスタイルを追加するマークダウンをサポートします。\n\nマークダウンの使用方法: 語句を強調するには、前後にアスタリスクを追加します。例: *強調*。Thingsはこれを検出して、語句をイタリックで表示します。これらのアスタリスクを削除すると、普通に戻ります。\n\nその他の例を紹介します:\n- アスタリスクを2つ続けて使用すると **ボールド** になります。\n- コロンを使うと ::テキストをハイライト:: できます。\n- 行の初めに “#” を挿入すると、見出しになります。\n- また、語句をダブルタップして選択してから“Aa”をタップすると、ポップオーバーからスタイルを選ぶことができます。\n\n詳細は以下のマークダウンのガイドを参照してください: culturedcode.com\/things\/help\/markdown\/",
+            "title" : "マークダウンを使ってメモを構成"
+          },
+          "operation" : "create",
+          "type" : "to-do"
+        },
+        {
+          "attributes" : {
+            "title" : "最後に…"
+          },
+          "operation" : "create",
+          "type" : "heading"
+        },
+        {
+          "attributes" : {
+            "notes" : "最新機能や開発情報などを一足先にお受け取りください。SNSでフォローしたり、以下からニュースレターにサインアップしてください：culturedcode.com\/follow\/",
+            "title" : "最新ニュースをどうぞ"
+          },
+          "operation" : "create",
+          "type" : "to-do"
+        },
+        {
+          "attributes" : {
+            "notes" : "Thingsを気に入っていただけたら、ぜひApp Storeで評価してください。皆さまの評価が大きな成果につながります！\n\nculturedcode.com\/things\/iphone\/appstore\/",
+            "title" : "Appを評価"
+          },
+          "operation" : "create",
+          "type" : "to-do"
+        },
+        {
+          "attributes" : {
+            "notes" : "他のデバイス向けの最適なThingsを手に入れることもできます。Thingsはすべてを同期した状態に保ちます。✨\n\nMac: culturedcode.com\/things\/mac\/appstore\/\niPad: culturedcode.com\/things\/ipad\/appstore\/\nVision: culturedcode.com\/things\/vision\/appstore\/",
+            "title" : "その他のデバイス向けのThingsを入手"
+          },
+          "operation" : "create",
+          "type" : "to-do"
+        },
+        {
+          "attributes" : {
+            "notes" : "ご質問がある場合、弊社ウェブサイトから豊富なサポート記事を参照してください。また、以下のリンクからお問い合わせいただけば、喜んでお手伝いします！\n\nculturedcode.com\/things\/support\/",
+            "title" : "ご質問ですか。お手伝いします！"
+          },
+          "operation" : "create",
+          "type" : "to-do"
+        }
+      ],
+      "notes" : "このプロジェクトにはThingsを使い始めるために必要なすべての情報が含まれています。どうぞご自由に試してください。いつでも新しいものを“設定”から作成できます。",
+      "title" : "Things for iPhoneをご紹介しましょう"
+    },
+    "operation" : "create",
+    "type" : "project"
+  }
+]

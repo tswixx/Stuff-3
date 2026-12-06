@@ -1,0 +1,356 @@
+[
+  {
+    "attributes" : {
+      "items" : [
+        {
+          "attributes" : {
+            "title" : "Grundkenntnisse"
+          },
+          "operation" : "create",
+          "type" : "heading"
+        },
+        {
+          "attributes" : {
+            "notes" : "Du siehst dir gerade eine Aufgabe an. Erledige sie, indem du links auf die Checkbox tippst. Erledigte Aufgaben werden am unteren Rand deines Projekts gesammelt.",
+            "title" : "Tippe auf diese Aufgabe"
+          },
+          "operation" : "create",
+          "type" : "to-do"
+        },
+        {
+          "attributes" : {
+            "notes" : "Du bist dran – schließe diese Aufgabe und tippe dann auf den blauen „+“-Button.",
+            "title" : "Erstelle eine neue Aufgabe"
+          },
+          "operation" : "create",
+          "type" : "to-do"
+        },
+        {
+          "attributes" : {
+            "notes" : "Tippe unten auf den Kalender-Button, um festzulegen, wann du diese Aufgabe bearbeiten wirst. Wähle „Heute“ aus.",
+            "title" : "Füge diese Aufgabe zu deiner Heute-Liste hinzu"
+          },
+          "operation" : "create",
+          "type" : "to-do"
+        },
+        {
+          "attributes" : {
+            "notes" : "Tippe erneut auf den Kalender-Button, wähle diesmal jedoch ein in der Zukunft liegendes Datum. Am entsprechenden Tag wird sie automatisch in der Liste „Heute“ angezeigt.\n\nInnerhalb von Projekten werden Aufgaben, die für einen späteren Zeitpunkt geplant sind, unten angezeigt.\n\nTipp: Streiche im schwarzen Popover nach unten, um die Tastatur einzublenden – dann kannst du Datum und Uhrzeit eingeben.",
+            "title" : "Plane diese Aufgabe für später ein"
+          },
+          "operation" : "create",
+          "type" : "to-do"
+        },
+        {
+          "attributes" : {
+            "notes" : "Um deine Liste umzusortieren, tippe und halte eine Aufgabe ausgewählt und ziehe sie an die gewünschte Position.",
+            "title" : "Sortiere deine Aufgaben um"
+          },
+          "operation" : "create",
+          "type" : "to-do"
+        },
+        {
+          "attributes" : {
+            "notes" : "Auf zu größeren Dingen! Verlasse dieses Projekt und gehe zu deinen Listen zurück. Tippe dann auf den blauen „+“-Button, um ein eigenes Projekt hinzuzufügen.",
+            "title" : "Erstelle ein Projekt"
+          },
+          "operation" : "create",
+          "type" : "to-do"
+        },
+        {
+          "attributes" : {
+            "notes" : "Erstelle einen Bereich für jeden Aspekt deines Lebens – Arbeit, Familie, Finanzen und so weiter. Du kannst deine Projekte diesen Bereichen zuordnen, um Ordnung zu halten.\n\nVerlasse dieses Projekt und gehe zurück zur Liste, tippe dann auf den blauen „+“-Button, um deinen ersten Bereich zu erstellen.\n\nIm Gegensatz zu Projekten werden Bereiche nie abgeschlossen.",
+            "title" : "Sorge mit Bereichen für Ordnung"
+          },
+          "operation" : "create",
+          "type" : "to-do"
+        },
+        {
+          "attributes" : {
+            "notes" : "Das war nun eigentlich alles, was du wissen musst. Füge nun eigene Projekte und Aufgaben hinzu.\n\nDu kannst jederzeit wieder dieses Projekt öffnen und unten mehr über die erweiterten Funktionen lernen. Wenn du mit diesem Projekt fertig bist, markiere es durch Tippen auf den obigen Fortschrittsring als erledigt.\n\nWir hoffen, dass dir Things genau so gut gefällt wie uns selbst!",
+            "title" : "Du bist fertig!"
+          },
+          "operation" : "create",
+          "type" : "to-do"
+        },
+        {
+          "attributes" : {
+            "title" : "Verfeinere dein Setup"
+          },
+          "operation" : "create",
+          "type" : "heading"
+        },
+        {
+          "attributes" : {
+            "notes" : "Du kannst deine Kalender in Things integrieren und alle deine Ereignisse und Aufgaben zentral an einem Ort gesammelt überblicken. Aktiviere diese Funktion in den Things-Einstellungen unter „Kalender-Ereignisse“.",
+            "title" : "Zeige deine Kalender-Ereignisse an"
+          },
+          "operation" : "create",
+          "type" : "to-do"
+        },
+        {
+          "attributes" : {
+            "checklist-items" : [
+              {
+                "attributes" : {
+                  "title" : "Öffne Safari."
+                },
+                "operation" : "create",
+                "type" : "checklist-item"
+              },
+              {
+                "attributes" : {
+                  "title" : "Tippe auf den Teilen-Button."
+                },
+                "operation" : "create",
+                "type" : "checklist-item"
+              },
+              {
+                "attributes" : {
+                  "title" : "Suche in der Icon-Zeile nach Things."
+                },
+                "operation" : "create",
+                "type" : "checklist-item"
+              },
+              {
+                "attributes" : {
+                  "title" : "Wenn Things nicht angezeigt wird, tippe auf „Mehr“, um es zu sehen."
+                },
+                "operation" : "create",
+                "type" : "checklist-item"
+              }
+            ],
+            "notes" : "Mit der Teilen-Erweiterung von Things kannst du in anderen Apps schnell Aufgaben erstellen.\n\nSo aktivierst du sie:",
+            "title" : "Aktiviere die Teilen-Erweiterung"
+          },
+          "operation" : "create",
+          "type" : "to-do"
+        },
+        {
+          "attributes" : {
+            "notes" : "Mit Widgets kannst du auf dem Home- oder Sperrbildschirm schnell deine Listen einsehen oder Aufgaben erstellen.\n\nAuf dem Home-Bildschirm:\n1. Halte ein App-Symbol mit dem Finger ausgewählt und wähle „Home-Bildschirm bearbeiten“.\n2. Tippe oben im Bildschirm auf den „+“-Button.\n3. Suche „Things“ und füge das Widget hinzu.\n4. Tippe auf das Widget, um es zu umzudrehen, und wähle dann die anzuzeigende Liste.\n\nAuf dem Sperrbildschirm:\n1. Sperre dein iPhone.\n2. Lege den Finger auf den Hintergrund.\n3. Tippe auf „Anpassen“.\n4. Tippe auf den Sperrbildschirm.\n5. Tippe auf eines der Rechtecke über oder unter der Uhr.\n6. Suche „Things“ und füge das Widget hinzu.\n7. Wenn das Widget eine Liste anzeigt, tippe darauf und wähle die anzuzeigende Liste aus.",
+            "title" : "Füge einige Widgets hinzu"
+          },
+          "operation" : "create",
+          "type" : "to-do"
+        },
+        {
+          "attributes" : {
+            "notes" : "Things Cloud synchronisiert deine Aufgaben zwischen Mac, iPad, iPhone, Watch und Vision Pro. Erstelle einen kostenlosen Account in den Things-Einstellungen unter „Things Cloud“.\n\nEin Things Cloud-Account ist auch dann sinnvoll, wenn du nur ein Gerät nutzt, da du so immer ein Backup deiner Daten hast.",
+            "title" : "Synchronisiere deine Geräte"
+          },
+          "operation" : "create",
+          "type" : "to-do"
+        },
+        {
+          "attributes" : {
+            "title" : "Steigere deine Produktivität"
+          },
+          "operation" : "create",
+          "type" : "heading"
+        },
+        {
+          "attributes" : {
+            "checklist-items" : [
+              {
+                "attributes" : {
+                  "title" : "Ziehe ihn nach oben, um an jeder beliebigen Stelle eine Aufgabe zu erstellen."
+                },
+                "operation" : "create",
+                "type" : "checklist-item"
+              },
+              {
+                "attributes" : {
+                  "title" : "Ziehe ihn zum Erstellen einer Überschrift in die linke Ecke dieses Projekts (eine gepunktete Linie erscheint)."
+                },
+                "operation" : "create",
+                "type" : "checklist-item"
+              }
+            ],
+            "notes" : "Der blaue Button am unteren Rand der Ansicht kann mehr, als man ihm zutraut – er lässt sich bewegen!",
+            "title" : "Ziehe den Plus-Button!"
+          },
+          "operation" : "create",
+          "type" : "to-do"
+        },
+        {
+          "attributes" : {
+            "notes" : "Ganz egal, in welcher Liste du dich gerade befindest, du kannst ganz einfach Aufgaben zu deinem Eingang hinzufügen. Ziehe den Plus-Button auf die an der linken Seite erscheinende Eingangs-Verknüpfung und lasse ihn dort los.",
+            "title" : "Schnell zum Eingang hinzufügen"
+          },
+          "operation" : "create",
+          "type" : "to-do"
+        },
+        {
+          "attributes" : {
+            "notes" : "Möchtest du schnell eine Aufgabe verschieben?\n→ Schiebe sie nach rechts.\n\nMöchtest du mehrere Aufgaben gleichzeitig bearbeiten?\n← Schiebe sie nach links.\n\nSchließe diese Aufgabe und probiere es aus!",
+            "title" : "Streiche für Schnellaktionen"
+          },
+          "operation" : "create",
+          "type" : "to-do"
+        },
+        {
+          "attributes" : {
+            "notes" : "Mit der Schnellsuche findest du Aufgaben einfach und mühelos. \n\nSchließe diese Aufgabe und scrolle zum oberen Rand des Projekts. Ziehe dann nach unten, um die Suche zu öffnen.\n\nBeginne einfach einzutippen, wonach du suchen möchtest – den Namen einer Liste, eines Projekts, einer Aufgabe oder ein Tag – und du wirst sofort dort hingeführt.",
+            "title" : "Suche und navigiere"
+          },
+          "operation" : "create",
+          "type" : "to-do"
+        },
+        {
+          "attributes" : {
+            "checklist-items" : [
+              {
+                "attributes" : {
+                  "title" : "Heize den Ofen auf 175 ºC vor."
+                },
+                "operation" : "create",
+                "type" : "checklist-item"
+              },
+              {
+                "attributes" : {
+                  "title" : "Mische 225 g Erdnussbutter mit 225 g weißem Zucker, gib ein Ei hinzu und verknete die Zutaten mit einem Handrührgerät, bis die Masse glatt und cremig ist."
+                },
+                "operation" : "create",
+                "type" : "checklist-item"
+              },
+              {
+                "attributes" : {
+                  "title" : "Forme auf einem Backblech kleine Kugeln und drücke sie dann mit einer Gabel platt, am besten in einem Zickzack-Muster."
+                },
+                "operation" : "create",
+                "type" : "checklist-item"
+              },
+              {
+                "attributes" : {
+                  "title" : "Backe die Fladen für 10 Minuten im Backofen und lasse sie dann 2 Minuten lang abkühlen."
+                },
+                "operation" : "create",
+                "type" : "checklist-item"
+              }
+            ],
+            "notes" : "Teile eine Aufgabe in einzelne Schritte auf, indem du eine Checkliste hinzufügst. Das ist praktisch für eine täglich anfallende Liste von Dingen, beim Kofferpacken, beim Einkaufen und so weiter.\n\nUnd wer hätte gedacht, dass das Rezept für Erdnussbutter-Kekse so einfach ist? 😃",
+            "title" : "Arbeite eine Aufgabe Schritt für Schritt ab"
+          },
+          "operation" : "create",
+          "type" : "to-do"
+        },
+        {
+          "attributes" : {
+            "notes" : "Eine gute Angewohnheit ist es, jeden Morgen die „Heute“-Liste zu überprüfen – so weißt du immer, was du über den Tag erledigen musst. Allerdings solltest du für alle Aufgaben, die du auf keinen Fall verpassen willst, eine Erinnerung einstellen. So kannst du sie nicht vergessen.\n\nTippe unten auf den Kalender-Button, tippe dann auf „Erinnerung hinzufügen“ und stelle eine Uhrzeit ein.",
+            "title" : "Lass dich rechtzeitig erinnern"
+          },
+          "operation" : "create",
+          "type" : "to-do"
+        },
+        {
+          "attributes" : {
+            "notes" : "Mit Tags kannst du Arbeitsabläufe in Things persönlich gestalten.\n\nBeispielsweise kannst du …\n- Tags für Orte wie „Büro“ oder „Zuhause“ verwenden\n- Alle „Besorgungen“ mit einem Tag versehen\n- Aufgaben mit dem Tag „Wichtig“ priorisieren\n- Aufgaben, für die du zuständig bist, mit deinem Namen taggen\n- Oder eigene Tags nach Bedarf erstellen\n\nTippe auf die Tag-Taste unten, um ein Tag hinzuzufügen. Um alle Aufgaben mit einem bestimmten Tag zu sehen, suche mit der Schnellsuche danach.",
+            "title" : "Füge Tags zu deinen Aufgaben hinzu"
+          },
+          "operation" : "create",
+          "type" : "to-do"
+        },
+        {
+          "attributes" : {
+            "checklist-items" : [
+              {
+                "attributes" : {
+                  "title" : "Aufgabe Nr. 1"
+                },
+                "operation" : "create",
+                "type" : "checklist-item"
+              },
+              {
+                "attributes" : {
+                  "title" : "Aufgabe Nr. 2"
+                },
+                "operation" : "create",
+                "type" : "checklist-item"
+              }
+            ],
+            "notes" : "Manchmal merkt man erst beim Eingeben einer Aufgabe, dass es sich bei ihr um ein komplexeres Projekt handeln wird. Das ist aber kein Problem: Tippe unten in der Werkzeugleiste auf ••• und wähle „Umwandeln“ aus.\n\nDiese Checklisten-Einträge werden dann zu Aufgaben in deinem neuen Projekt:",
+            "title" : "Konvertiere in ein Projekt"
+          },
+          "operation" : "create",
+          "type" : "to-do"
+        },
+        {
+          "attributes" : {
+            "notes" : "Es gibt Dinge, die man alle paar Tage, Wochen oder Monate immer wieder erledigen muss. Erstelle einfach eine wiederkehrende Aufgabe, um dich am richtigen Tag daran erinnern zu lassen. Das spart viel Zeit und hilft dir, deine Aufgaben zuverlässig und regelmäßig zu erledigen.\n\nTippe unten in der Werkzeugleiste auf ••• und wähle „Wiederholen“ aus, um die Aufgabe zu einer wiederkehrenden Aufgabe zu machen.",
+            "title" : "Erstelle wiederkehrende Aufgaben"
+          },
+          "operation" : "create",
+          "type" : "to-do"
+        },
+        {
+          "attributes" : {
+            "notes" : "Wenn du mit Things sowohl dein Arbeits- als auch dein Privatleben organisierst, wirst du einige Aufgaben auf eine spätere Uhrzeit des Tages verschieben wollen: Tippe dazu auf den Kalender-Button und wähle „Heute Abend“ aus.",
+            "title" : "Plane deinen Abend"
+          },
+          "operation" : "create",
+          "type" : "to-do"
+        },
+        {
+          "attributes" : {
+            "notes" : "Mit Siri kannst du schnell neue Aufgaben hinzufügen oder eine Liste anzeigen lassen. Erfahre mehr über Siri in den Things-Einstellungen unter „Siri“.",
+            "title" : "Probiere Siri aus"
+          },
+          "operation" : "create",
+          "type" : "to-do"
+        },
+        {
+          "attributes" : {
+            "notes" : "Things unterstützt Markdown, damit du deine Notizen strukturieren und gestalten kannst.\n\nSo funktioniert’s: Um ein Wort zu betonen, setze einfach einen Asterisk davor und danach, nämlich so: *betont*. Things erkennt dies und stellt das Wort kursiv dar. Wenn du diese Asteriske wieder entfernst, wird die Schrift wieder normal angezeigt.\n\nEinige weitere Tipps:\n- Mit zwei Asterisken machst du Text **fett**\n- Mit Doppelpunkten wird Text ::hervorgehoben::\n- Füge ein „#“ am Anfang einer Zeile ein, um sie als Überschrift zu formatieren.\n- Du kannst auch ein Wort durch Doppeltippen auswählen, dann auf „Aa“ tippen und im Popover eine Formatierung wählen.\n\nMehr erfährst du in unserem Markdown-Guide: culturedcode.com\/things\/help\/markdown\/",
+            "title" : "Strukturiere deine Notizen mit Markdown"
+          },
+          "operation" : "create",
+          "type" : "to-do"
+        },
+        {
+          "attributes" : {
+            "title" : "Eines noch …"
+          },
+          "operation" : "create",
+          "type" : "heading"
+        },
+        {
+          "attributes" : {
+            "notes" : "Erfahre als Erster von den neusten Entwicklungen und Funktionen. Folge uns in sozialen Medien oder melde dich bei unserem Newsletter an: culturedcode.com\/follow\/",
+            "title" : "Bleib auf dem Laufenden"
+          },
+          "operation" : "create",
+          "type" : "to-do"
+        },
+        {
+          "attributes" : {
+            "notes" : "Gefällt dir Things? Bitte gib im App Store eine Bewertung ab – das hilft uns gewaltig!\n\nculturedcode.com\/things\/iphone\/appstore\/",
+            "title" : "Bewerte Things"
+          },
+          "operation" : "create",
+          "type" : "to-do"
+        },
+        {
+          "attributes" : {
+            "notes" : "Du kannst die App auch auf deinen anderen Geräten erhalten. Things hält alles synchronisiert. ✨\n\nMac: culturedcode.com\/things\/mac\/appstore\/\niPad: culturedcode.com\/things\/ipad\/appstore\/\nVision: culturedcode.com\/things\/vision\/appstore\/",
+            "title" : "Hol dir Things für deine anderen Geräte"
+          },
+          "operation" : "create",
+          "type" : "to-do"
+        },
+        {
+          "attributes" : {
+            "notes" : "Solltest du Fragen haben, schau dich einfach in unserer großen Sammlung von Supportartikeln um. Natürlich kannst du uns auch gerne eine Nachricht senden – wir helfen gerne!\n\nculturedcode.com\/things\/support\/",
+            "title" : "Hast du Fragen? Wir helfen gerne!"
+          },
+          "operation" : "create",
+          "type" : "to-do"
+        }
+      ],
+      "notes" : "Dieses Projekt zeigt dir alles, was du über Things wissen musst – spiele einfach in diesem Projekt herum und tobe dich ruhig aus. In den Einstellungen kannst du immer ein neues Tutorial-Projekt erstellen.",
+      "title" : "Lerne Things für iPhone kennen"
+    },
+    "operation" : "create",
+    "type" : "project"
+  }
+]

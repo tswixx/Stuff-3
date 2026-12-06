@@ -1,0 +1,595 @@
+{
+    "common": {
+        "imageSuffix": {
+            "type": "CascadingString",
+            "cascade": [
+                [
+                    "light",
+                    ""
+                ],
+                [
+                    "dark",
+                    "-Dark"
+                ]
+            ]
+        }
+    },
+    "taskView": {
+        "checkboxColor": {
+            "type": "CascadingColor",
+            "cascade": [
+                [
+                    "light",
+                    "#0009165f"
+                ],
+                [
+                    "dark",
+                    "#ecf4ff63"
+                ]
+            ]
+        },
+        "checkboxCompletedColor": {
+            "type": "CascadingColor",
+            "cascade": [
+                [
+                    "light",
+                    "#0056abff"
+                ],
+                [
+                    "dark",
+                    "#5ca5ffff"
+                ]
+            ]
+        },
+        "projectPieColor": {
+            "type": "CascadingColor",
+            "cascade": [
+                [
+                    "light",
+                    "#0056abff"
+                ],
+                [
+                    "dark",
+                    "#5ca5ffff"
+                ]
+            ]
+        },
+        "projectPieSomedayColor": {
+            "type": "CascadingColor",
+            "cascade": [
+                [
+                    "light",
+                    "#0009165f"
+                ],
+                [
+                    "dark",
+                    "#ecf4ff63"
+                ]
+            ]
+        },
+        "projectPieCompletedColor": {
+            "type": "CascadingColor",
+            "cascade": [
+                [
+                    "light",
+                    "#0056abff"
+                ],
+                [
+                    "dark",
+                    "#5ca5ffff"
+                ]
+            ]
+        },
+        "projectPieCanceledColor": {
+            "type": "CascadingColor",
+            "cascade": [
+                [
+                    "light",
+                    "#0056abff"
+                ],
+                [
+                    "dark",
+                    "#5ca5ffff"
+                ]
+            ]
+        },
+        "titleColor": {
+            "type": "CascadingColor",
+            "cascade": [
+                [
+                    "light",
+                    "#000000ff"
+                ],
+                [
+                    "dark",
+                    "#ffffffff"
+                ]
+            ]
+        },
+        "titleLoggedColor": {
+            "type": "CascadingColor",
+            "cascade": [
+                [
+                    "light",
+                    "#0009165f"
+                ],
+                [
+                    "dark",
+                    "#ecf4ff63"
+                ]
+            ]
+        },
+        "titleCompletedColor": {
+            "type": "CascadingColor",
+            "cascade": [
+                [
+                    "light",
+                    "#0009165f"
+                ],
+                [
+                    "dark",
+                    "#ecf4ff63"
+                ]
+            ]
+        },
+        "titlePlaceholderColor": {
+            "type": "CascadingColor",
+            "cascade": [
+                [
+                    "light",
+                    "#0009165f"
+                ],
+                [
+                    "dark",
+                    "#ecf4ff63"
+                ]
+            ]
+        },
+        "titleRecessedColor": {
+            "type": "CascadingColor",
+            "cascade": [
+                [
+                    "light",
+                    "#0009165f"
+                ],
+                [
+                    "dark",
+                    "#ecf4ff63"
+                ]
+            ]
+        },
+        "secondaryTextColor": {
+            "type": "CascadingColor",
+            "cascade": [
+                [
+                    "light",
+                    "#0009165f"
+                ],
+                [
+                    "dark",
+                    "#ecf4ff63"
+                ]
+            ]
+        },
+        "secondaryTextLoggedColor": {
+            "type": "CascadingColor",
+            "cascade": [
+                [
+                    "light",
+                    "#0009165f"
+                ],
+                [
+                    "dark",
+                    "#ecf4ff63"
+                ]
+            ]
+        },
+        "secondaryTextCompletedColor": {
+            "type": "CascadingColor",
+            "cascade": [
+                [
+                    "light",
+                    "#0009165f"
+                ],
+                [
+                    "dark",
+                    "#ecf4ff63"
+                ]
+            ]
+        },
+        "secondaryTextPlaceholderColor": {
+            "type": "CascadingColor",
+            "cascade": [
+                [
+                    "light",
+                    "#0009165f"
+                ],
+                [
+                    "dark",
+                    "#ecf4ff63"
+                ]
+            ]
+        },
+        "secondaryTextRecessedColor": {
+            "type": "CascadingColor",
+            "cascade": [
+                [
+                    "light",
+                    "#0009165f"
+                ],
+                [
+                    "dark",
+                    "#ecf4ff63"
+                ]
+            ]
+        },
+        "todayIndicatorColor": {
+            "type": "CascadingColor",
+            "cascade": [
+                [
+                    "light",
+                    "#f6d43aff"
+                ],
+                [
+                    "dark",
+                    "#ffdf62fe"
+                ]
+            ]
+        },
+        "dailyReviewIndicatorColor": {
+            "type": "CascadingColor",
+            "cascade": [
+                [
+                    "light",
+                    "#f6d43aff"
+                ],
+                [
+                    "dark",
+                    "#ffdf62fe"
+                ]
+            ]
+        },
+        "eveningIndicatorColor": {
+            "type": "CascadingColor",
+            "cascade": [
+                [
+                    "light",
+                    "#0048ac8e"
+                ],
+                [
+                    "dark",
+                    "#8abbffd1"
+                ]
+            ]
+        },
+        "startTextColor": {
+            "type": "CascadingColor",
+            "cascade": [
+                [
+                    "light",
+                    "#00050d95"
+                ],
+                [
+                    "dark",
+                    "#f2f7ffa0"
+                ]
+            ]
+        },
+        "startBackgroundColor": {
+            "type": "CascadingColor",
+            "cascade": [
+                [
+                    "light",
+                    "#00193d19"
+                ],
+                [
+                    "dark",
+                    "#d7e8ff2a"
+                ]
+            ]
+        },
+        "alarmIndicatorColor": {
+            "type": "CascadingColor",
+            "cascade": [
+                [
+                    "light",
+                    "#0009165f"
+                ],
+                [
+                    "dark",
+                    "#ecf4ff63"
+                ]
+            ]
+        },
+        "alarmTextColor": {
+            "type": "CascadingColor",
+            "cascade": [
+                [
+                    "light",
+                    "#0009165f"
+                ],
+                [
+                    "dark",
+                    "#ecf4ff63"
+                ]
+            ]
+        },
+        "repeatingBadgeForegroundColor": {
+            "type": "CascadingColor",
+            "cascade": [
+                [
+                    "light",
+                    "#1b61c2ff"
+                ],
+                [
+                    "dark",
+                    "#1b61c2ff"
+                ]
+            ]
+        },
+        "repeatingBadgeBackgroundColor": {
+            "type": "CascadingColor",
+            "cascade": [
+                [
+                    "light",
+                    "#cce1ffff"
+                ],
+                [
+                    "dark",
+                    "#cce1ffff"
+                ]
+            ]
+        },
+        "dueDateTextColor": {
+            "type": "CascadingColor",
+            "cascade": [
+                [
+                    "light",
+                    "#0009165f"
+                ],
+                [
+                    "dark",
+                    "#ecf4ff63"
+                ]
+            ]
+        },
+        "dueDateCompletedTextColor": {
+            "type": "CascadingColor",
+            "cascade": [
+                [
+                    "light",
+                    "#0009165f"
+                ],
+                [
+                    "dark",
+                    "#ecf4ff63"
+                ]
+            ]
+        },
+        "dueDateRedTextColor": {
+            "type": "CascadingColor",
+            "cascade": [
+                [
+                    "light",
+                    "#f90043e6"
+                ],
+                [
+                    "dark",
+                    "#ff4b67fd"
+                ]
+            ]
+        },
+        "notesIconColor": {
+            "type": "CascadingColor",
+            "cascade": [
+                [
+                    "light",
+                    "#000f253c"
+                ],
+                [
+                    "dark",
+                    "#e3efff40"
+                ]
+            ]
+        },
+        "checklistIconColor": {
+            "type": "CascadingColor",
+            "cascade": [
+                [
+                    "light",
+                    "#000f253c"
+                ],
+                [
+                    "dark",
+                    "#e3efff40"
+                ]
+            ]
+        },
+        "tagIconColor": {
+            "type": "CascadingColor",
+            "cascade": [
+                [
+                    "light",
+                    "#000f253c"
+                ],
+                [
+                    "dark",
+                    "#e3efff40"
+                ]
+            ]
+        }
+    },
+    "todayExtension": {
+        "todayListPressedBackgroundColor": {
+            "type": "CascadingColor",
+            "cascade": [
+                [
+                    "light",
+                    "#00000013"
+                ],
+                [
+                    "dark",
+                    "#ffffff1a"
+                ]
+            ]
+        },
+        "actionTextColor": {
+            "type": "CascadingColor",
+            "cascade": [
+                [
+                    "light",
+                    "#0009165f"
+                ],
+                [
+                    "dark",
+                    "#ecf4ff63"
+                ]
+            ]
+        },
+        "actionImageColor": {
+            "type": "CascadingColor",
+            "cascade": [
+                [
+                    "light",
+                    "#0009165f"
+                ],
+                [
+                    "dark",
+                    "#ecf4ff63"
+                ]
+            ]
+        },
+        "messageViewTextColor": {
+            "type": "CascadingColor",
+            "cascade": [
+                [
+                    "light",
+                    "#000000ff"
+                ],
+                [
+                    "dark",
+                    "#ffffffff"
+                ]
+            ]
+        },
+        "messageViewButtonTextColor": {
+            "type": "CascadingColor",
+            "cascade": [
+                [
+                    "light",
+                    "#ffffffff"
+                ],
+                [
+                    "dark",
+                    "#ffffffff"
+                ]
+            ]
+        },
+        "messageViewButtonBackgroundColor": {
+            "type": "CascadingColor",
+            "cascade": [
+                [
+                    "light",
+                    "#2482efff"
+                ],
+                [
+                    "dark",
+                    "#5ca5ffff"
+                ]
+            ]
+        },
+        "messageViewButtonBackgroundPressedColor": {
+            "type": "CascadingColor",
+            "cascade": [
+                [
+                    "light",
+                    "#2175d7ff"
+                ],
+                [
+                    "dark",
+                    "#5394e5ff"
+                ]
+            ]
+        }
+    },
+    "intentsExtension": {
+        "listHeaderTitleColor": {
+            "type": "CascadingColor",
+            "cascade": [
+                [
+                    "light",
+                    "#000000ff"
+                ],
+                [
+                    "dark",
+                    "#ffffffff"
+                ]
+            ]
+        },
+        "listHeaderSeparatorBackgroundColor": {
+            "type": "CascadingColor",
+            "cascade": [
+                [
+                    "light",
+                    "#001b411c"
+                ],
+                [
+                    "dark",
+                    "#cce2ff1f"
+                ]
+            ]
+        },
+        "listHeaderProjectPieColor": {
+            "type": "CascadingColor",
+            "cascade": [
+                [
+                    "light",
+                    "#0056abff"
+                ],
+                [
+                    "dark",
+                    "#5ca5ffff"
+                ]
+            ]
+        },
+        "listHeaderProjectPieSomedayColor": {
+            "type": "CascadingColor",
+            "cascade": [
+                [
+                    "light",
+                    "#0009165f"
+                ],
+                [
+                    "dark",
+                    "#ecf4ff63"
+                ]
+            ]
+        },
+        "listHeaderAreaColor": {
+            "type": "CascadingColor",
+            "cascade": [
+                [
+                    "light",
+                    "#269c6ebf"
+                ],
+                [
+                    "dark",
+                    "#7dc4a8ff"
+                ]
+            ]
+        },
+        "listHeaderTagColor": {
+            "type": "CascadingColor",
+            "cascade": [
+                [
+                    "light",
+                    "#000e218f"
+                ],
+                [
+                    "dark",
+                    "#edf4ffc1"
+                ]
+            ]
+        }
+    }
+}
