@@ -28,11 +28,15 @@ jobs:
           accept-android-sdk-licenses: true
           packages: platform-tools
 
-      - name: Grant execute permission for gradlew
-        run: chmod +x android/gradlew
+      - name: Download Gradle 8.8
+        run: |
+          curl -sL https://services.gradle.org/distributions/gradle-8.8-bin.zip -o gradle-8.8-bin.zip
+          unzip -q gradle-8.8-bin.zip
+          echo "GRADLE_HOME=$PWD/gradle-8.8" >> $GITHUB_ENV
+          echo "$PWD/gradle-8.8/bin" >> $GITHUB_PATH
 
       - name: Build debug APK
-        run: ./android/gradlew :app:assembleDebug --no-daemon
+        run: gradle :app:assembleDebug --no-daemon --project-dir android
         env:
           ANDROID_HOME: ${{ env.ANDROID_HOME }}
           ANDROID_SDK_ROOT: ${{ env.ANDROID_HOME }}
